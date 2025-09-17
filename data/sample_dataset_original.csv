@@ -1,0 +1,4 @@
+question,complexity_level,math_type,short_answer,ground_truth_reasoning
+"Find the distance between points (1,2) and (4,6)?",medium,geometry,5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.
+What is the derivative of x^2 + 3x + 1?,medium,calculus,2x + 3,"Using power rule: d/dx(x^2) = 2x, d/dx(3x) = 3, d/dx(1) = 0. So derivative is 2x + 3."
+Solve for x: 2x + 5 = 13,easy,algebra,4,Subtract 5 from both sides: 2x = 8. Divide by 2: x = 4.

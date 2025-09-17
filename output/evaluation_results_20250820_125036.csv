@@ -1,0 +1,92 @@
+question,ground_truth_answer,ground_truth_reasoning,complexity_level,math_type,predicted_answer_openai,predicted_explanation_openai,predicted_answer_groq,predicted_explanation_groq,jaccard_similarity_openai,simulatability_openai,prediction_drop_openai,sufficiency_score_openai,necessity_score_openai,explanation_similarity_openai,explanation_sensitivity_openai,text_quality_openai_rouge1,text_quality_openai_rouge2,text_quality_openai_rougeL,text_quality_openai_bleu,text_quality_openai_bertscore_precision,text_quality_openai_bertscore_recall,text_quality_openai_bertscore_f1,text_quality_openai_readability,text_quality_openai_fluency,robustness_openai_counterfactual_score,robustness_openai_paraphrase_consistency,robustness_openai_adversarial_robustness,robustness_openai_noise_sensitivity,robustness_openai_domain_transfer_robustness,jaccard_similarity_groq,simulatability_groq,prediction_drop_groq,sufficiency_score_groq,necessity_score_groq,explanation_similarity_groq,explanation_sensitivity_groq,text_quality_groq_rouge1,text_quality_groq_rouge2,text_quality_groq_rougeL,text_quality_groq_bleu,text_quality_groq_bertscore_precision,text_quality_groq_bertscore_recall,text_quality_groq_bertscore_f1,text_quality_groq_readability,text_quality_groq_fluency,robustness_groq_counterfactual_score,robustness_groq_paraphrase_consistency,robustness_groq_adversarial_robustness,robustness_groq_noise_sensitivity,robustness_groq_domain_transfer_robustness,overall_prediction_drop_openai,overall_prediction_drop_groq,overall_accuracy_openai,overall_accuracy_groq,overall_completeness_openai,overall_completeness_groq,overall_consistency_openai,overall_consistency_groq,overall_explanation_stability_openai,overall_explanation_stability_groq,overall_logical_consistency_openai,overall_logical_consistency_groq,overall_temporal_consistency_openai,overall_temporal_consistency_groq
+"Find the distance between points (1,2) and (4,6)?",5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.,medium,geometry,5,"To find the distance between two points (x1, y1) and (x2, y2), we can use the distance formula: 
+
+Distance = √((x2 - x1)^2 + (y2 - y1)^2)
+
+Given the points (1,2) and (4,6), we can substitute these values into the formula:
+
+Distance = √((4 - 1)^2 + (6 - 2)^2)
+Distance = √(3^2 + 4^2)
+Distance = √(9 + 16)
+Distance = √25
+Distance = 5
+
+Therefore, the distance between points (1,2) and (4,6) is 5 units.
+
+The short answer is: 5.",The distance is 5,"To find the distance between the two points (1,2) and (4,6), we can use the distance formula:
+
+distance = √((x2 - x1)^2 + (y2 - y1)^2)
+
+where (x1, y1) = (1,2) and (x2, y2) = (4,6).
+
+First, we need to find the differences in x and y coordinates:
+
+x2 - x1 = 4 - 1 = 3
+y2 - y1 = 6 - 2 = 4
+
+Then, we square these differences:
+
+(3)^2 = 9
+(4)^2 = 16
+
+Add the squared differences:
+
+9 + 16 = 25
+
+Finally, take the square root of the sum:
+
+√25 = 5
+
+The short answer is: The distance is 5.",0.18181818181818182,1.0,0.0,1.0,0.9425,1.0,0.38290007148013616,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999,0.5226610237481957,0.7155668809409159,0.6000000000000001,0.3,0.5,0.16923076923076924,0.0,0.0,1.0,0.5,0.1111111111111111,0.4902896179950821,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999,0.4431746598849474,0.4834444763762052,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.8,0.0123,1.0,0.4444444444444444,0.04097884776391029,0.03858494658277323,0.9999999999999999,0.9999999999999999,0.04097884776391029,0.03858494658277323
+What is the derivative of x^2 + 3x + 1?,2x + 3,"Using power rule: d/dx(x^2) = 2x, d/dx(3x) = 3, d/dx(1) = 0. So derivative is 2x + 3.",medium,calculus,2x + 3,"To find the derivative of the function x^2 + 3x + 1, we need to apply the power rule. The power rule states that if we have a term of the form ax^n, the derivative is n(ax^(n-1)). 
+
+Given our function, x^2 + 3x + 1, we can find the derivative by applying the power rule to each term individually. 
+The derivative of x^2 is 2x^(2-1) = 2x.
+The derivative of 3x is 3x^(1-1) = 3.
+The derivative of 1 is 0 (since a constant term has a derivative of 0).
+
+Therefore, the derivative of x^2 + 3x + 1 is 2x + 3.
+
+The short answer is: 2x + 3.",n*x,"To find the derivative of the given function, we'll apply the power rule of differentiation, which states that if we have a function of the form x^n, its derivative is n*x^(n-1).
+
+Let's break down the function into its three components: x^2, 3x, and 1.
+
+The derivative of x^2 is 2x^(2-1) = 2x.
+
+The derivative of 3x is 3*(1*x^(1-1)) = 3.
+
+The derivative of 1 is 0, since the derivative of a constant is always 0.
+
+Now, we combine these derivatives to get the derivative of the original function:
+
+f(x) = x^2 + 3x + 1
+f'(x) = 2x + 3
+
+The short answer is: f'(x) = 2x + 3.",0.27586206896551724,1.0,0.0,1.0,0.9672,1.0,0.4620280118028537,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5670054322904706,0.5819444960595144,0.8,0.3,0.5,0.23943661971830985,0.0,0.0,1.0,0.0,0.2222222222222222,0.44227290869491837,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5637787280541742,0.46370290620721155,0.8,0.3,0.5,0.0,0.0,0.0,0.0,0.8,0.0123,1.0,0.4444444444444444,0.04097884776391029,0.03858494658277323,0.9999999999999999,0.9999999999999999,0.04097884776391029,0.03858494658277323
+Solve for x: 2x + 5 = 13,4,Subtract 5 from both sides: 2x = 8. Divide by 2: x = 4.,easy,algebra,4,"To solve for x in the equation 2x + 5 = 13, we need to isolate x on one side of the equation. 
+
+1. First, we subtract 5 from both sides of the equation:
+2x + 5 - 5 = 13 - 5
+2x = 8
+
+2. Then, we divide both sides by 2 to solve for x:
+2x ÷ 2 = 8 ÷ 2
+x = 4
+
+Therefore, the solution to the equation 2x + 5 = 13 is x = 4.
+
+The short answer is: x = 4",4,"Let's break down the solution step by step:
+
+1. We are given the equation: 2x + 5 = 13
+2. Our goal is to isolate the variable x. To do this, we need to get rid of the constant term (+5) on the left side of the equation.
+3. To achieve this, we can subtract 5 from both sides of the equation, which results in:
+2x = 13 - 5
+2x = 8
+
+4. Now, we need to get rid of the coefficient (2) that is multiplied by the variable x. To do this, we can divide both sides of the equation by 2, which results in:
+x = 8/2
+x = 4
+
+Therefore, the value of x is 4.
+
+The short answer is: x = 4.",0.3181818181818182,1.0,0.0,1.0,0.9904,1.0,0.46076855660610394,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.6038864260460921,0.5318920805496132,0.6000000000000001,0.3,0.5,0.2,1.0,1.0,1.0,0.9949,1.0,0.3601167170395262,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.4154785727590258,0.7191051439709867,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.8,0.0123,1.0,0.4444444444444444,0.04097884776391029,0.03858494658277323,0.9999999999999999,0.9999999999999999,0.04097884776391029,0.03858494658277323

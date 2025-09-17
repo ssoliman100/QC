@@ -1,0 +1,4 @@
+question,prediction_drop_openai,prediction_drop_groq,sufficiency_score_openai,sufficiency_score_groq,necessity_score_openai,necessity_score_groq
+"Find the distance between points (1,2) and (4,6)?",0.0,0.0,1.0,1.0,1.0,0.9969
+What is the derivative of x^2 + 3x + 1?,0.0,0.0,1.0,1.0,0.9439,0.9722
+Solve for x: 2x + 5 = 13,0.0,0.0,1.0,1.0,0.9881,0.996

@@ -1,0 +1,96 @@
+question,ground_truth_answer,ground_truth_reasoning,complexity_level,math_type,predicted_answer_openai,predicted_explanation_openai,predicted_answer_groq,predicted_explanation_groq,explanation_similarity_openai,explanation_similarity_groq,explanation_sensitivity_openai,explanation_sensitivity_groq
+"Find the distance between points (1,2) and (4,6)?",5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.,medium,geometry,5,"To find the distance between two points (x1, y1) and (x2, y2), we can use the distance formula: 
+
+d = √((x2 - x1)^2 + (y2 - y1)^2)
+
+Given the points (1, 2) and (4, 6), we substitute the values into the formula:
+
+d = √((4 - 1)^2 + (6 - 2)^2)
+d = √(3^2 + 4^2)
+d = √(9 + 16)
+d = √25
+d = 5
+
+Therefore, the distance between points (1, 2) and (4, 6) is 5 units.
+
+The short answer is: 5",,"To find the distance between two points (x1, y1) and (x2, y2), we use the distance formula:
+
+√((x2 - x1)^2 + (y2 - y1)^2)
+
+In this case, x1 = 1, y1 = 2, x2 = 4, and y2 = 6. Plugging these values into the formula, we get:
+
+√((4 - 1)^2 + (6 - 2)^2)
+= √((3)^2 + (4)^2)
+= √(9 + 16)
+= √25
+
+So, the distance between points (1,2) and (4,6) is √25.",1.0,0.0,0.35731547671369046,0.27267017582531855
+What is the derivative of x^2 + 3x + 1?,2x + 3,"Using power rule: d/dx(x^2) = 2x, d/dx(3x) = 3, d/dx(1) = 0. So derivative is 2x + 3.",medium,calculus,2x + 3,"To find the derivative of the function x^2 + 3x + 1, we will apply the power rule of differentiation. 
+
+Step 1: Derivative of x^2 is 2x
+Step 2: Derivative of 3x is 3
+Step 3: Derivative of 1 (constant) is 0
+
+Putting it all together, the derivative of x^2 + 3x + 1 is 2x + 3.
+
+The short answer is: 2x + 3.",The short answer is: 5x,"To find the derivative of x^2 + 3x + 1, we'll apply the power rule and the sum rule of differentiation.
+
+First, let's separate the terms:
+
+f(x) = x^2 + 3x + 1
+
+Next, we'll differentiate each term separately:
+
+f'(x) = d(x^2)/dx + d(3x)/dx + d(1)/dx
+
+Using the power rule, which states that if f(x) = x^n, then f'(x) = nx^(n-1), we get:
+
+d(x^2)/dx = 2x^(2-1) = 2x
+d(3x)/dx = 3(1)x^(1-1) = 3x
+
+The derivative of a constant is zero, so:
+
+d(1)/dx = 0
+
+Now, we'll combine the results:
+
+f'(x) = 2x + 3x + 0
+
+Combine like terms:
+
+f'(x) = 5x
+
+The short answer is: The short answer is: 5x.",1.0,0.13793103448275862,0.2831298639161238,0.4965184057717853
+Solve for x: 2x + 5 = 13,4,Subtract 5 from both sides: 2x = 8. Divide by 2: x = 4.,easy,algebra,4,"To solve for x, we will first isolate x by subtracting 5 from both sides of the equation:
+2x + 5 - 5 = 13 - 5
+2x = 8
+
+Next, we will divide by 2 to solve for x:
+2x/2 = 8/2
+x = 4
+
+Therefore, x = 4. 
+
+The short answer is: x = 4.",4,"To solve for x, we need to isolate the variable x on one side of the equation. Here's the step-by-step solution:
+
+1. The given equation is 2x + 5 = 13. Our goal is to get x on one side of the equation, so we'll start by subtracting 5 from both sides:
+
+2x + 5 = 13
+
+Subtracting 5 from both sides gives us:
+
+2x = 13 - 5
+2x = 8
+
+2. Now we have an equation in the form 2x = 8. To find the value of x, we can divide both sides by 2:
+
+2x = 8
+
+Dividing both sides by 2 gives us:
+
+x = 8/2
+x = 4
+
+Therefore, the value of x is 4.
+
+The short answer is: x = 4.",1.0,1.0,0.2055246559592783,0.4360891399212594

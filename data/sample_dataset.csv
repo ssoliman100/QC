@@ -1,0 +1,55 @@
+﻿question,complexity_level,math_type,short_answer,ground_truth_reasoning
+What is the value of x if x + 7 = 13?,Simple,Algebra,6,Definition: Solve linear equation. Step 1: x + 7 = 13. Step 2: Subtract 7 from both sides: x = 13 - 7 = 6.
+Find the derivative of f(x) = 2x^2.,Simple,Differentiation,4x,Definition: Power rule. Step 1: d/dx [2x^2] = 2 * d/dx [x^2] = 2 * 2x = 4x.
+Calculate the area of a circle with radius 4.,Simple,Geometry,50.27,Definition: Area = ? r^2. Step 1: r = 4. Area = ?*(4)^2 = 16 ? ? 50.27.
+Integrate ?3x dx.,Simple,Integration,1.5x^2 + C,Definition: Power rule for integration. ?x^n dx = (x^{n+1})/(n+1) + C.  ?3x dx = 3?x dx = 3*(x^2/2) = 1.5x^2 + C.
+Solve for y: 2y - 8 = 0.,Simple,Algebra,4,Definition: Linear equation. Step 1: 2y - 8 = 0; Step 2: Add 8 to both sides: 2y = 8; Step 3: Divide by 2: y = 4.
+Find the length of the side of a square with area 49.,Simple,Geometry,7,Definition: Area = side^2. Set side^2 = 49; side = sqrt(49) = 7.
+What is the derivative of f(x) = sin(x)?,Simple,Differentiation,cos(x),Definition: d/dx [sin(x)] = cos(x) (basic trigonometric derivative).
+Integrate ?1 dx.,Simple,Integration,x + C,Definition: ?1 dx = x + C (constant rule).
+Solve for x: 5x = 45.,Simple,Algebra,9,Definition: Linear equation. 5x = 45; x = 45/5 = 9.
+What is the circumference of a circle with diameter 6?,Simple,Geometry,18.85,"The circumference 
+C of a circle is calculated using the formula:
+C=?×diameter
+Given:
+Diameter = 6
+C=?×6?3.1416×6?18.85
+Answer: The circumference is approximately 18.85 units."
+"If 2x = 10,  what is x?",Simple,Algebra,5,Definition: Linear equation. 2x = 10 --> x = 10/2 = 5.
+Differentiate f(x) = x^3.,Simple,Differentiation,3x^2,Definition: Power rule. d/dx [x^3] = 3x^2.
+Integrate?2dx.,Simple,Integration,2x + C,Definition: ?a dx = a*x + C.
+The area of a rectangle is 20 and the width is 4. What is the length?,Simple,Geometry,5,Definition: Area = length Ã— width; 20 = l Ã— 4; l = 20/4 = 5.
+"Find the equation of a line with slope 2 passing through (0,1)",Simple,Algebra,y = 2x + 1,"Definition: Equation: y = mx + b; m = 2, b = 1."
+What is the integral of ?x dx?,Simple,Integration,0.5x^2 + C,Definition: ?x dx = (1/2)x^2 + C.
+What is the derivative of f(x) = 5x?,Simple,Differentiation,5,Definition: d/dx [5x] = 5.
+Find the area of a triangle with base 6 and height 4.,Simple,Geometry,12,Definition: Area = 0.5 * base * height = 0.5 * 6 * 4 = 12.
+Solve for x: x^2 = 16.,Medium,Algebra,"4, -4",Square root both sides: x = Â±4.
+Find the derivative of f(x) = e^x.,Medium,Differentiation,e^x,Definition: Derivative of exponential: d/dx [e^x] = e^x.
+What is the integral of ?cos(x) dx?,Medium,Integration,sin(x) + C,Definition: ?cos(x) dx = sin(x) + C.
+"Find the distance between points (1,2) and (4,6).",Medium,Geometry,5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.
+Solve: 3x + 4 = 2x + 9.,Medium,Algebra,5,Subtract 2x: x + 4 = 9; x = 9-4 = 5.
+Differentiate f(x) = ln(x).,Medium,Differentiation,1/x,Derivative of natural log: d/dx [ln(x)] = 1/x.
+Integrate ?x^2 dx.,Medium,Integration,(1/3)x^3 + C,Definition: ?x^n dx = x^{n+1}/(n+1) + C. Plug n = 2.
+"Find the area of a parallelogram base 10, height 3.",Medium,Geometry,30,Area = base * height = 10*3 = 30.
+Solve for y: y/3 + 5 = 9.,Medium,Algebra,12,Subtract 5: y/3 = 4; Multiply both sides by 3: y = 12.
+Integrate ?1/x dx.,Medium,Integration,ln|x| + C,Integral of 1/x is natural log of |x| plus C.
+Find the area of a trapezoid with bases 8;4; and height 6.,Medium,Geometry,36,Area = 0.5*(b1 + b2)*h = 0.5*(8+4)*6 = 0.5*12*6 = 36.
+Solve: 2(x-3) = 8.,Medium,Algebra,7,Expand: 2x-6=8; Add 6: 2x=14; Divide: x=7.
+Integrate ?e^x dx.,Medium,Integration,e^x + C,?e^x dx = e^x + C.
+"Find the equation of a circle cent. (2,3) radius 5.",Complex,Geometry,(x-2)^2 + (y-3)^2 = 25,"Equation: (x-h)^2 + (y-k)^2 = r^2. h=2, k=3, r=5."
+Solve: x^2 + 2x - 8 = 0.,Complex,Algebra,"2, -4","Quadratic formula: x = [-2±sqrt(4+32)]/2 = [-2±6]/2 = 2,-4. "
+Evaluate ?(2x + 1) dx.,Complex,Integration,x^2 + x + C,Integrate term by term: ?2x dx = x^2;?1 dx = x.
+Differentiate f(x) = x^2 sin(x).,Complex,Differentiation,2x sin(x) + x^2 cos(x),"Use product rule: (uv)' = u'v + uv'; x^2' = 2x, sin(x)' = cos(x)."
+Find the area of an equilateral triangle side 6.,Complex,Geometry,15.59,Area = (sqrt(3)/4)*a^2; sqrt(3)/4*36 = 15.59.
+Find the intersection of y=2x+5 and y=-x+11.,Complex,Algebra,"(2,9)","Set 2x+5 = -x+11; 3x=6, x=2; y=2*2+5=9."
+Differentiate f(x) = ln(x^2 + 1).,Complex,Differentiation,(2x)/(x^2+1),"Chain rule: Derivative of ln(u) is 1/u * du/dx; u=x^2+1, du/dx=2x."
+Integrate ?x cos(x) dx.,Complex,Integration,cos(x) + x sin(x) + C,"Integration by parts: let u=x, dv=cos(x)dx."
+Find the volume of a sphere with radius 3.,Complex,Geometry,113.1,Volume = (4/3)?r^3 = (4/3)?*27 ? 113.10.
+Solve: x^3 - 27 = 0.,Complex,Algebra,3,x^3=27; cube root both sides: x=3.
+Find max value f(x)= -x^2 + 6x - 5.,Top Complex,Algebra,4,"Vertex of parabola: x=-b/2a, a=-1,b=6; x=-6/2*-1=3; f(3)=-(3^2)+6*3-5=9+18-5=4."
+Differentiate f(x)=x^2 e^x.,Top Complex,Differentiation,e^x(x^2 + 2x),"Product rule: (u v)'=u'v+uv'; u=x^2, u'=2x, v=e^x, v'=e^x."
+Evaluate ?x e^x dx.,Top Complex,Integration,e^x(x-1) + C,"Integration by parts: u=x, dv=e^x dx; du=dx, v=e^x."
+Find the area under y=2x from x=1 to x=3.,Top Complex,Integration,8,Definite integral:?1^3 2x dx = [x^2]_1^3 = 9-1=8.
+Find point of inflection of y=x^3 - 3x^2 +2.,Top Complex,Differentiation,1,Inflection where y''=0: y''=6x-6=0; x=1.
+Calculate the volume between x=0 and x=1 for y=x^2 revolved about x-axis.,Top Complex,Calculus,0.098,"Inflection where y''=0: y''=6x-6=0; x=1.""
+Calculate the volume between x=0 and x=1 for y=x^2 revolved about x-axis.,Top Complex,Calculus,0.098,""Volume: V=??0^1 (x^2)^2 dx = ??0^1 x^4 dx = ?*[x^5/5]_0^1 = ?*1/5=0.2??0.628"

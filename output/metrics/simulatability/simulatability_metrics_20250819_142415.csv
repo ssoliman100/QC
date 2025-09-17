@@ -1,0 +1,4 @@
+question,simulatability_openai,simulatability_groq
+"Find the distance between points (1,2) and (4,6)?",1.0,1.0
+What is the derivative of x^2 + 3x + 1?,1.0,1.0
+Solve for x: 2x + 5 = 13,1.0,1.0

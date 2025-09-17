@@ -1,0 +1,82 @@
+question,ground_truth_answer,ground_truth_reasoning,complexity_level,math_type,predicted_answer_openai,predicted_explanation_openai,predicted_answer_groq,predicted_explanation_groq,text_quality_openai_rouge1,text_quality_openai_rouge2,text_quality_openai_rougeL,text_quality_openai_bleu,text_quality_openai_bertscore_precision,text_quality_openai_bertscore_recall,text_quality_openai_bertscore_f1,text_quality_openai_readability,text_quality_openai_fluency,text_quality_groq_rouge1,text_quality_groq_rouge2,text_quality_groq_rougeL,text_quality_groq_bleu,text_quality_groq_bertscore_precision,text_quality_groq_bertscore_recall,text_quality_groq_bertscore_f1,text_quality_groq_readability,text_quality_groq_fluency
+"Find the distance between points (1,2) and (4,6)?",5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.,medium,geometry,5,"To find the distance between points (1,2) and (4,6), we use the distance formula: 
+
+d = √((x₂ - x₁)² + (y₂ - y₁)²)
+d = √((4 - 1)² + (6 - 2)²)
+d = √(3² + 4²)
+d = √(9 + 16)
+d = √25
+d = 5
+
+Therefore, the distance between points (1,2) and (4,6) is 5 units.
+
+The short answer is: 5.",5,"To find the distance between points (1,2) and (4,6), we can use the distance formula:
+
+Distance = √((x2-x1)^2 + (y2-y1)^2)
+
+In this case, x1 = 1, y1 = 2, x2 = 4, and y2 = 6.
+
+Plugging these values into the formula, we get:
+
+Distance = √((4-1)^2 + (6-2)^2)
+= √((3)^2 + (4)^2)
+= √(9 + 16)
+= √25
+= 5
+
+The short answer is: 5",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+What is the derivative of x^2 + 3x + 1?,2x + 3,"Using power rule: d/dx(x^2) = 2x, d/dx(3x) = 3, d/dx(1) = 0. So derivative is 2x + 3.",medium,calculus,2x + 3,"To find the derivative of x^2 + 3x + 1, we can apply the power rule for differentiation. The power rule states that if we have a function of the form f(x) = ax^n, then the derivative is f'(x) = anx^(n-1).
+
+In this case, we have x^2 + 3x + 1. Applying the power rule to each term separately:
+- The derivative of x^2 is 2x^(2-1) = 2x.
+- The derivative of 3x is 3x^(1-1) = 3.
+- The derivative of 1 is 0 (since the derivative of a constant is always 0).
+
+Combining these results, the derivative of x^2 + 3x + 1 is:
+f'(x) = 2x + 3 + 0
+f'(x) = 2x + 3
+
+Therefore, the derivative of x^2 + 3x + 1 is 2x + 3.
+
+The short answer is: 2x + 3",The derivative of x^2 + 3x + 1 is 2x + 3,"To find the derivative of x^2 + 3x + 1, we'll apply the power rule and the sum rule of differentiation.
+
+1. The power rule states that if we have a function of the form x^n, the derivative is nx^(n-1). Therefore, the derivative of x^2 is 2x^(2-1) = 2x.
+2. The sum rule states that the derivative of a sum is the sum of the derivatives. So, the derivative of x^2 + 3x + 1 is the sum of the derivatives of each term:
+	* Derivative of x^2 is 2x
+	* Derivative of 3x is 3 (since the derivative of x is 1 and we multiply by 3)
+	* Derivative of 1 is 0 (since the derivative of a constant is always 0)
+3. Finally, we combine the derivatives of each term:
+	* 2x + 3 + 0 = 2x + 3
+
+The short answer is: The derivative of x^2 + 3x + 1 is 2x + 3.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Solve for x: 2x + 5 = 13,4,Subtract 5 from both sides: 2x = 8. Divide by 2: x = 4.,easy,algebra,4,"To solve for x in the equation 2x + 5 = 13, we need to isolate x on one side of the equation. 
+
+Step 1: Subtract 5 from both sides of the equation
+2x + 5 - 5 = 13 - 5
+2x = 8
+
+Step 2: Divide both sides by 2 to solve for x
+2x / 2 = 8 / 2
+x = 4
+
+The short answer is: x = 4",4,"To solve for x, I'll follow these steps:
+
+1. Subtract 5 from both sides of the equation to isolate the term with the variable (x):
+
+2x + 5 = 13
+
+Subtracting 5 from both sides yields:
+
+2x = 13 - 5
+2x = 8
+
+2. Divide both sides of the equation by 2 to solve for x:
+
+2x = 8
+
+Dividing both sides by 2 gives:
+
+x = 8 ÷ 2
+x = 4
+
+The short answer is: x = 4.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999

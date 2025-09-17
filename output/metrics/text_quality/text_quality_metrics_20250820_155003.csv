@@ -1,0 +1,1245 @@
+question,ground_truth_answer,ground_truth_reasoning,complexity_level,math_type,predicted_answer_openai,predicted_explanation_openai,predicted_answer_groq,predicted_explanation_groq,text_quality_openai_rouge1,text_quality_openai_rouge2,text_quality_openai_rougeL,text_quality_openai_bleu,text_quality_openai_bertscore_precision,text_quality_openai_bertscore_recall,text_quality_openai_bertscore_f1,text_quality_openai_readability,text_quality_openai_fluency,text_quality_groq_rouge1,text_quality_groq_rouge2,text_quality_groq_rougeL,text_quality_groq_bleu,text_quality_groq_bertscore_precision,text_quality_groq_bertscore_recall,text_quality_groq_bertscore_f1,text_quality_groq_readability,text_quality_groq_fluency
+What is the value of x if x + 7 = 13?,6,Definition: Solve linear equation. Step 1: x + 7 = 13. Step 2: Subtract 7 from both sides: x = 13 - 7 = 6.,Simple,Algebra,6,"To find the value of x, we need to isolate x in the equation x + 7 = 13.
+
+1. Start with the equation x + 7 = 13.
+2. Subtract 7 from both sides to isolate x. This gives us x = 13 - 7.
+3. Simplify the equation to get x = 6.
+
+Therefore, the value of x is 6.
+The short answer is: x = 6.",6,"To solve for x, we need to isolate the variable x on one side of the equation.
+
+The equation is: x + 7 = 13
+
+First, we can subtract 7 from both sides of the equation to get:
+
+x + 7 - 7 = 13 - 7
+
+This simplifies to:
+
+x = 6
+
+So, the value of x is 6.
+
+The short answer is: x = 6.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Find the derivative of f(x) = 2x^2.,4x,Definition: Power rule. Step 1: d/dx [2x^2] = 2 * d/dx [x^2] = 2 * 2x = 4x.,Simple,Differentiation,4x,"To find the derivative of f(x) = 2x^2, we will use the power rule for differentiation. This rule states that if f(x) = x^n, then the derivative of f(x) is f'(x) = nx^(n-1).
+
+In this case, n = 2. Therefore, using the power rule, we get:
+f'(x) = 2 * 2x^(2-1) = 4x
+
+So, the derivative of f(x) = 2x^2 is f'(x) = 4x.
+
+The short answer is: f'(x) = 4x.",2x,"To find the derivative of f(x) = 2x^2, we'll use the power rule of differentiation, which states that if f(x) = x^n, then f'(x) = nx^(n-1).
+
+Step 1: Write the function in the form: f(x) = x^n
+
+In this case, f(x) = 2x^2, so we write it as: f(x) = x^2
+
+Step 2: Apply the power rule
+
+The power rule tells us that if f(x) = x^n, then f'(x) = nx^(n-1). In this case, n = 2, so:
+
+f'(x) = 2x^(2-1)
+= 2x^1
+= 2x
+
+Step 3: Simplify the derivative
+
+Our final answer is: 2x
+
+The short answer is: f'(x) = 2x.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Calculate the area of a circle with radius 4.,50.27,Definition: Area = ? r^2. Step 1: r = 4. Area = ?*(4)^2 = 16 ? ? 50.27.,Simple,Geometry,50,"To calculate the area of a circle with radius 4, we use the formula for the area of a circle, which is A = πr^2. 
+First, we substitute the given radius, r = 4, into the formula: A = π(4)^2 = 16π. 
+Next, we calculate the area by multiplying 16 by π, which is approximately 3.14159: 16π ≈ 16 * 3.14159 ≈ 50.26544. 
+Therefore, the area of a circle with radius 4 is approximately 50.26544 square units. 
+
+The short answer is: 50.26544 square units.",The short answer is: 50,"To calculate the area of a circle with radius 4, we can use the formula:
+
+A = πr^2
+
+Where A is the area and r is the radius.
+
+First, we identify the given value: the radius is 4.
+
+Next, we substitute this value into the formula:
+
+A = π(4)^2
+
+To simplify, we can evaluate the exponentiation first:
+
+A = π(16)
+
+The value of π (pi) is approximately 3.14, so we can multiply it by 16:
+
+A ≈ 3.14 × 16
+
+A ≈ 50.24
+
+So, the area of the circle with radius 4 is approximately 50.24 square units.
+
+The short answer is: The short answer is: 50.24.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Integrate ?3x dx.,1.5x^2 + C,Definition: Power rule for integration. ?x^n dx = (x^{n+1})/(n+1) + C.  ?3x dx = 3?x dx = 3*(x^2/2) = 1.5x^2 + C.,Simple,Integration,the integral of 3x dx is (3/2)x^2,"To integrate ?3x dx, we first need to add 1 to the power of x (which gives x^2) and divide by the new power, making the integral equal to (3/2)x^2. 
+The short answer is: the integral of 3x dx is (3/2)x^2.",(3x^2)/2 + C,"To integrate ?3x dx, we can start by recognizing that the integral is of the form ?f(x) dx, where f(x) = 3x. To integrate this, we can use the power rule of integration, which states that:
+
+?x^n dx = (x^(n+1))/(n+1) + C
+
+In this case, n = 1, so we have:
+
+?3x dx = (3x^(1+1))/(1+1) + C = (3x^2)/2 + C
+
+So, the final answer is:
+
+The short answer is: (3x^2)/2 + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999
+Solve for y: 2y - 8 = 0.,4,Definition: Linear equation. Step 1: 2y - 8 = 0; Step 2: Add 8 to both sides: 2y = 8; Step 3: Divide by 2: y = 4.,Simple,Algebra,4,"To solve for y, we first need to isolate y. 
+1. Add 8 to both sides of the equation: 2y - 8 + 8 = 0 + 8 → 2y = 8
+2. Divide both sides by 2 to solve for y: 2y/2 = 8/2 → y = 4
+
+The short answer is: y = 4",8,"Let's solve for y step by step:
+
+2y - 8 = 0
+
+First, I'll add 8 to both sides of the equation to get:
+
+2y = 8 + 8
+
+This simplifies to:
+
+2y = 16
+
+Next, I'll divide both sides by 2 to isolate y:
+
+2y ÷ 2 = 16 ÷ 2
+
+This simplifies to:
+
+y = 8
+
+The short answer is: y = 8.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999
+Find the length of the side of a square with area 49.,7,Definition: Area = side^2. Set side^2 = 49; side = sqrt(49) = 7.,Simple,Geometry,7,"To find the length of the side of a square with area 49, we can use the formula for the area of a square, which is side length squared. In this case, the area is 49, so we can set up the equation as follows:
+
+side length * side length = 49
+
+Let's find the square root of 49 to solve for the side length:
+
+√(side length * side length) = √49
+side length = 7
+
+Therefore, the length of the side of the square with area 49 is 7.
+
+The short answer is: 7.",The length of the side of the square is: 7,"Let's break this problem down step by step!
+
+1. We are given that the square has an area of 49. The formula for the area of a square is: Area = side^2
+
+So, we can set up an equation using the given area:
+
+49 = side^2
+
+This equation states that the square of the side length is equal to 49.
+
+2. To find the side length, we need to find the square root of both sides of the equation. The square root of 49 is 7, since 7^2 = 49.
+
+So, we have:
+
+side^2 = 49
+
+side = √49
+
+side = 7
+
+3. Therefore, the length of the side of the square is 7.
+
+The short answer is: The length of the side of the square is: 7.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+What is the derivative of f(x) = sin(x)?,cos(x),Definition: d/dx [sin(x)] = cos(x) (basic trigonometric derivative).,Simple,Differentiation,cos(x),"The derivative of f(x) = sin(x) can be found using the derivative rules for trigonometric functions. The derivative of sin(x) is found by taking the derivative of its parent function sin(u), where u = x. The derivative of sin(u) is cos(u), so the derivative of sin(x) is cos(x).
+
+Therefore, the derivative of f(x) = sin(x) is f'(x) = cos(x).
+
+The short answer is: f'(x) = cos(x)",-sin(x),"To find the derivative of f(x) = sin(x), we'll use the power rule and the chain rule of differentiation. The power rule states that if f(x) = x^n, then f'(x) = nx^(n-1). The chain rule states that if f(x) = g(h(x)), then f'(x) = g'(h(x)) \* h'(x).
+
+First, let's rewrite f(x) = sin(x) as f(x) = (cos(u))^(1/1), where u = x. Now, we can apply the chain rule. Let g(u) = cos(u) and h(x) = x. Then, f(x) = g(h(x)) = g(x) = cos(x). The derivative of g(u) = cos(u) is g'(u) = -sin(u), using the power rule. Now, we need to apply the chain rule:
+
+f'(x) = g'(h(x)) \* h'(x) = -sin(x) \* 1 = -sin(x)
+
+So, the derivative of f(x) = sin(x) is f'(x) = -sin(x).
+
+The short answer is: -sin(x).",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Integrate ?1 dx.,x + C,Definition: ?1 dx = x + C (constant rule).,Simple,Integration,x + C,"To integrate ∫1 dx, we need to find the antiderivative of 1 with respect to x. The antiderivative of any constant is simply that constant times x, so the antiderivative of 1 with respect to x is x. Therefore, the integral of 1 dx is simply x + C, where C is the constant of integration. 
+
+The short answer is: x + C",x + C,"The integral we're asked to solve is ∫1 dx. Let's break it down step by step.
+
+1. The integral is a antiderivative, which means we need to find the function whose derivative is 1.
+
+2. The derivative of x is 1, so the antiderivative of 1 is x + C, where C is the constant of integration.
+
+3. Since we can't know the value of the constant of integration without more information, we leave it as x + C.
+
+4. Therefore, the result of the integral is ∫1 dx = x + C.
+
+The short answer is: ∫1 dx = x + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999
+Solve for x: 5x = 45.,9,Definition: Linear equation. 5x = 45; x = 45/5 = 9.,Simple,Algebra,9,"To solve for x in the equation 5x = 45, we need to isolate x by dividing both sides by 5. 
+
+5x = 45
+x = 45/5
+x = 9
+
+Therefore, the solution to the equation is x = 9.
+
+The short answer is: x = 9.",9,"Let's solve for x step by step:
+
+1. We are given the equation 5x = 45.
+2. Our goal is to isolate the variable x, which means we want to get rid of the 5 that is multiplied by x.
+3. To do this, we can divide both sides of the equation by 5. This will ""cancel out"" the 5 that is multiplied by x.
+
+So, we divide both sides of the equation by 5:
+
+5x = 45
+x = 45 ÷ 5
+
+4. When we divide 45 by 5, we get:
+
+x = 9
+
+So, the value of x is 9.
+
+The short answer is: x = 9.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+What is the circumference of a circle with diameter 6?,18.85,"The circumference 
+C of a circle is calculated using the formula:
+C=?×diameter
+Given:
+Diameter = 6
+C=?×6?3.1416×6?18.85
+Answer: The circumference is approximately 18.85 units.",Simple,Geometry,The circumference is approximately 18,"To find the circumference of a circle, we can use the formula C = π*d, where C is the circumference, π is Pi (approximately 3.14159), and d is the diameter of the circle.
+
+Given that the diameter of the circle is 6, we can plug this value into the formula:
+C = π*6
+C = 3.14159*6
+C = 18.84954
+
+Therefore, the circumference of a circle with a diameter of 6 is approximately 18.85 units.
+
+The short answer is: The circumference is approximately 18.85 units.",The short answer is: 9,"Let's break down the problem step by step.
+
+The diameter of the circle is given as 6. We need to find the circumference of the circle. The formula to find the circumference of a circle is:
+
+Circumference = π × Diameter
+
+where π is a mathematical constant approximately equal to 3.14.
+
+First, we need to convert the diameter to radius. Diameter is twice the radius, so:
+
+Radius = Diameter / 2 = 6 / 2 = 3
+
+Now that we have the radius, we can plug it into the formula for circumference:
+
+Circumference = π × Radius = 3.14 × 3 = 9.42
+
+So, the circumference of the circle with diameter 6 is approximately 9.42.
+
+The short answer is: The short answer is: 9.42.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+"If 2x = 10,  what is x?",5,Definition: Linear equation. 2x = 10 --> x = 10/2 = 5.,Simple,Algebra,5,"Given that 2x = 10, we need to solve for x. 
+
+1. Divide both sides by 2 to isolate x: 
+2x / 2 = 10 / 2
+x = 5
+
+Therefore, x is equal to 5.
+
+The short answer is: x = 5",5,"To solve for x, we can start by recognizing that the equation 2x = 10 is a linear equation, where the variable x is being multiplied by the coefficient 2.
+
+Step 1: Divide both sides of the equation by 2, which is the coefficient multiplying x. This will isolate the variable x.
+
+2x = 10
+÷ 2
+x = 10 ÷ 2
+
+Step 2: Perform the division.
+
+x = 5
+
+Therefore, the value of x is 5.
+
+The short answer is: The short answer is: x = 5.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Differentiate f(x) = x^3.,3x^2,Definition: Power rule. d/dx [x^3] = 3x^2.,Simple,Differentiation,3x^2,"To differentiate the function f(x) = x^3, we first need to apply the power rule of differentiation, which states that the derivative of x^n with respect to x is n*x^(n-1). 
+
+1. Given function: f(x) = x^3
+2. Apply power rule: f'(x) = 3*x^(3-1) = 3*x^2
+3. Therefore, the derivative of f(x) = x^3 is f'(x) = 3x^2.
+
+The short answer is: f'(x) = 3x^2.",3x^2,"To differentiate f(x) = x^3, I'll use the power rule of differentiation, which states that if f(x) = x^n, then f'(x) = nx^(n-1).
+
+Here's the step-by-step process:
+
+1. Identify the function: f(x) = x^3
+2. Determine the exponent: The exponent of the function is 3.
+3. Apply the power rule: Since the exponent is 3, I'll multiply the exponent by the base (x) to get nx^(n-1). In this case, n = 3, so I'll multiply 3 by x^2.
+
+So, the derivative of f(x) = x^3 is:
+
+f'(x) = 3x^(3-1) = 3x^2
+
+The short answer is: f'(x) = 3x^2.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Integrate?2dx.,2x + C,Definition: ?a dx = a*x + C.,Simple,Integration,2x,"To integrate 2dx, we need to treat 2 as a constant and integrate dx. The integral of dx is x, so when we integrate 2dx, we get 2x. 
+
+Therefore, the integral of 2dx is 2x. 
+
+The short answer is: 2x.",x^2 + C,"A simple integration question!
+
+The question is to find the integral of 2x with respect to x, which we denote as ∫2x dx.
+
+To evaluate this integral, we can use the power rule of integration, which states that:
+
+∫x^n dx = (x^(n+1)) / (n+1) + C
+
+where n is a constant, and C is the constant of integration.
+
+In this case, we have n = 1, since the term is x^1 or simply x.
+
+So, applying the power rule, we get:
+
+∫2x dx = 2 ∫x dx
+= 2 [(x^(1+1)) / (1+1) + C]
+= 2 [(x^2) / 2 + C]
+= x^2 + C
+
+where C is the constant of integration.
+
+The short answer is: ∫2x dx = x^2 + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+The area of a rectangle is 20 and the width is 4. What is the length?,5,Definition: Area = length Ã— width; 20 = l Ã— 4; l = 20/4 = 5.,Simple,Geometry,5,"To find the length of the rectangle, we can use the formula for the area of a rectangle, which is length multiplied by width. Given that the area is 20 and the width is 4, we can plug these values into the formula:
+
+Length x 4 = 20
+
+Dividing both sides by 4, we get:
+
+Length = 20 / 4
+Length = 5
+
+Therefore, the length of the rectangle is 5. 
+
+The short answer is: 5.",5,"Step 1: We are given that the area of the rectangle is 20, which can be represented by the formula:
+
+Area = Length × Width
+
+Step 2: We are also given that the width is 4, so we can substitute this value into the formula to get:
+
+20 = Length × 4
+
+Step 3: To solve for the length, we can divide both sides of the equation by 4, which gives us:
+
+Length = 20 ÷ 4
+Length = 5
+
+Therefore, the length of the rectangle is 5.
+
+The short answer is: 5.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999
+"Find the equation of a line with slope 2 passing through (0,1)",y = 2x + 1,"Definition: Equation: y = mx + b; m = 2, b = 1.",Simple,Algebra,2x + 1,"To find the equation of a line with slope 2 passing through the point (0,1), we can use the point-slope form of a linear equation, which is y - y1 = m(x - x1), where (x1, y1) is the given point and m is the slope.
+
+Given that the slope is 2 and the point is (0,1), we have y - 1 = 2(x - 0)
+Simplifying this equation, we get y - 1 = 2x
+
+So, the equation of the line with slope 2 passing through (0,1) is y = 2x + 1
+
+The short answer is: y = 2x + 1",2x + 1,"To find the equation of a line with slope 2 passing through (0,1), we can use the point-slope form of a linear equation:
+
+y - y1 = m(x - x1)
+
+where (x1, y1) is the point (0,1), and m is the slope (2).
+
+First, we plug in the values we know:
+
+y - 1 = 2(x - 0)
+
+This simplifies to:
+
+y - 1 = 2x
+
+Next, we add 1 to both sides of the equation to get:
+
+y = 2x + 1
+
+This is the equation of the line with slope 2 passing through (0,1).
+
+The short answer is: y = 2x + 1.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+What is the integral of ?x dx?,0.5x^2 + C,Definition: ?x dx = (1/2)x^2 + C.,Simple,Integration,x^2/2 + C,"To find the integral of ?x dx, we can simply apply the power rule for integration, which states that the integral of x^n dx is (x^(n+1))/(n+1) + C, where C is the constant of integration. In this case, n = 1, so we have x^(1+1)/(1+1) + C = x^2/2 + C.
+
+Therefore, the integral of ?x dx is x^2/2 + C.
+
+The short answer is: x^2/2 + C",x^2 / 2 + C,"A simple integral!
+
+The integral of x with respect to x is denoted as ∫x dx. To evaluate this integral, we can use the power rule of integration, which states that:
+
+∫x^n dx = (x^(n+1)) / (n+1) + C
+
+In this case, n = 1, so we have:
+
+∫x dx = (x^(1+1)) / (1+1) + C
+= (x^2) / 2 + C
+
+where C is the constant of integration.
+
+So, the integral of x with respect to x is x^2 / 2 + C.
+
+The short answer is: ∫x dx = x^2 / 2 + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+What is the derivative of f(x) = 5x?,5,Definition: d/dx [5x] = 5.,Simple,Differentiation,5,"To find the derivative of f(x) = 5x, we can use the power rule for derivatives which states that the derivative of a constant multiple of x raised to a power n is n times that constant multiplied by x raised to the power n-1. In this case, the power n is 1.
+
+1. Identify the function: f(x) = 5x
+2. Apply the power rule: derivative of 5x is 5 * 1 * x^(1-1) = 5 * x^0 = 5 * 1 = 5
+
+Therefore, the derivative of f(x) = 5x is f'(x) = 5.
+
+The short answer is: 5.",5,"To find the derivative of f(x) = 5x, we can use the power rule of differentiation, which states that if f(x) = x^n, then f'(x) = nx^(n-1).
+
+In this case, we have f(x) = 5x, which can be written as 5x^1. The derivative of x^1 is simply x^0, or 1. Therefore, the derivative of 5x is 5 times the derivative of x^1, which is:
+
+f'(x) = 5 × 1 = 5
+
+So, the derivative of f(x) = 5x is f'(x) = 5.
+
+The short answer is: 5.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Find the area of a triangle with base 6 and height 4.,12,Definition: Area = 0.5 * base * height = 0.5 * 6 * 4 = 12.,Simple,Geometry,12 square units,"The formula to calculate the area of a triangle is A = 1/2 * base * height. 
+Given that the base is 6 and the height is 4, we can substitute these values into the formula. 
+So, A = 1/2 * 6 * 4
+A = 1/2 * 24
+A = 12 
+Therefore, the area of the triangle is 12 square units. 
+
+The short answer is: 12 square units.",The short answer is: 12,"To find the area of a triangle, we use the formula:
+
+ Area = (base × height) / 2
+
+In this case, the base is 6 and the height is 4. We can plug these values into the formula:
+
+ Area = (6 × 4) / 2
+= (24) / 2
+= 12
+
+So, the area of the triangle is 12 square units.
+
+The short answer is: The short answer is: 12.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Solve for x: x^2 = 16.,"4, -4",Square root both sides: x = Â±4.,Medium,Algebra,"4, -4","To solve for x in the equation x^2 = 16, we need to find the square root of both sides to eliminate the square.
+1. Taking the square root of both sides: x = ±√16
+2. Simplifying the square root of 16: x = ±4
+3. Therefore, the two solutions for x are x = 4 and x = -4.
+The short answer is: x = 4, -4.",±4,"To solve for x, I'll start by recognizing that x^2 = 16 is a quadratic equation. Since the coefficient of the squared term (x^2) is 1, this is a simple quadratic equation that can be solved easily.
+
+First, I'll take the square root of both sides of the equation:
+
+x^2 = 16
+
+√x^2 = √16
+
+This simplifies to:
+
+x = ±√16
+
+Since 16 is a perfect square (it can be expressed as 4^2), I can simplify the square root further:
+
+x = ±4
+
+So, the solutions to the equation are x = 4 and x = -4.
+
+The short answer is: x = ±4.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find the derivative of f(x) = e^x.,e^x,Definition: Derivative of exponential: d/dx [e^x] = e^x.,Medium,Differentiation,e^x,"To find the derivative of the function f(x) = e^x, we will use the formula for the derivative of an exponential function. The derivative of e^x is simply the function itself because the derivative of e^x with respect to x is just e^x. 
+
+So, the derivative of f(x) = e^x is f'(x) = e^x.
+
+Therefore, the short answer is: f'(x) = e^x.",e^x,"Let's find the derivative of f(x) = e^x.
+
+Step 1: Recall the power rule of differentiation, which states that if f(x) = x^n, then f'(x) = nx^(n-1).
+
+Step 2: In this case, we have f(x) = e^x, which is equivalent to f(x) = (1)^(x) (since e is just a base-1 number).
+
+Step 3: Applying the power rule, we get f'(x) = 1 * (1)^(x-1) = e^x.
+
+Step 4: Since e^x is itself, the derivative of e^x is still e^x.
+
+The short answer is: f'(x) = e^x.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+What is the integral of ?cos(x) dx?,sin(x) + C,Definition: ?cos(x) dx = sin(x) + C.,Medium,Integration,sin(x) + C,"To find the integral of cos(x) dx, we can use the trigonometric identity that relates the integral of cos(x) to sin(x). Thus, the integral of cos(x) dx is sin(x) + C, where C is the constant of integration. This is because the derivative of sin(x) is cos(x) and there is a constant term that disappears when taking the integral.
+
+Therefore, the integral of cos(x) dx is sin(x) + C.
+
+The short answer is: sin(x) + C",sin(x) + C,"A classic calculus question!
+
+To evaluate the integral of cos(x) dx, we can use the fundamental theorem of calculus, which states that the integral of a function f(x) with respect to x is equal to the antiderivative of f(x) evaluated at the limits of integration.
+
+First, let's find the antiderivative of cos(x). To do this, we can use the fact that the derivative of sin(x) is cos(x), so we can integrate both sides with respect to x:
+
+∫cos(x) dx = sin(x) + C
+
+where C is the constant of integration.
+
+Now, we can evaluate the antiderivative at the limits of integration. Let's say our limits are from a to b:
+
+∫a^b cos(x) dx = [sin(x)]a^b
+
+To evaluate this expression, we can substitute the limits into the antiderivative:
+
+[sin(x)]a^b = [sin(b) - sin(a)]
+
+So, the final answer is:
+
+The short answer is: ∫cos(x) dx = sin(x) + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+"Find the distance between points (1,2) and (4,6).",5,Distance formula: sqrt[(4-1)^2 + (6-2)^2] = sqrt[9+16] = sqrt[25] = 5.,Medium,Geometry,5,"To find the distance between two points (x1,y1) and (x2,y2), we use the distance formula: 
+
+distance = √((x2 - x1)^2 + (y2 - y1)^2)
+
+Given points (1,2) and (4,6), we plug the values into the formula:
+
+distance = √((4 - 1)^2 + (6 - 2)^2)
+distance = √(3^2 + 4^2)
+distance = √(9 + 16)
+distance = √25
+distance = 5
+
+Therefore, the distance between points (1,2) and (4,6) is 5 units. 
+
+The short answer is: 5.",√25,"To find the distance between the two points, we can use the distance formula:
+
+distance = √((x2 - x1)^2 + (y2 - y1)^2)
+
+First, we identify the coordinates of the points:
+
+(x1, y1) = (1, 2)
+(x2, y2) = (4, 6)
+
+Next, we plug these coordinates into the distance formula:
+
+distance = √((4 - 1)^2 + (6 - 2)^2)
+distance = √((3)^2 + (4)^2)
+distance = √(9 + 16)
+distance = √25
+
+So, the distance between the points (1,2) and (4,6) is:
+
+The short answer is: √25",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999
+Solve: 3x + 4 = 2x + 9.,5,Subtract 2x: x + 4 = 9; x = 9-4 = 5.,Medium,Algebra,5,"To solve the given equation 3x + 4 = 2x + 9, we need to isolate the variable x.
+
+Step 1: Subtract 2x from both sides:
+3x + 4 - 2x = 2x + 9 - 2x
+x + 4 = 9
+
+Step 2: Subtract 4 from both sides:
+x + 4 - 4 = 9 - 4
+x = 5
+
+Therefore, the solution to the equation 3x + 4 = 2x + 9 is x = 5.
+
+The short answer is: x = 5",5,"To solve the equation 3x + 4 = 2x + 9, I'll follow these steps:
+
+Step 1: My goal is to isolate the variable x. To do this, I'll try to get all the x terms on one side of the equation.
+
+Currently, the equation is 3x + 4 = 2x + 9. I can start by moving all the x terms to one side by subtracting 2x from both sides:
+
+3x - 2x + 4 = 9
+x + 4 = 9
+
+Step 2: Now that I have a simpler equation, I can try to isolate the variable x. To do this, I'll subtract 4 from both sides:
+
+x + 4 - 4 = 9 - 4
+x = 5
+
+That's it! I've solved for x and found that x = 5.
+
+The short answer is: x = 5.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Differentiate f(x) = ln(x).,1/x,Derivative of natural log: d/dx [ln(x)] = 1/x.,Medium,Differentiation,1/x,"To differentiate the function f(x) = ln(x), we can use the differentiation rule for logarithmic functions: the derivative of ln(x) is 1/x. This is because ln(x) can be rewritten as y = ln(x) = e^y = x, where y is a constant. 
+
+Therefore, the derivative of f(x) = ln(x) is f'(x) = 1/x. 
+
+The short answer is: f'(x) = 1/x.",1/x,"To differentiate f(x) = ln(x), we'll use the chain rule and the derivative of the natural logarithm.
+
+Let's start by recalling the derivative of the natural logarithm: 
+
+d/dx (ln(u)) = 1/u
+
+where u is a function of x. In our case, u(x) = x, so:
+
+u(x) = x => d/dx (ln(u)) = 1/x
+
+The problem is asking us to differentiate f(x) = ln(x) with respect to x, which means we need to apply the chain rule. The chain rule states that:
+
+d/dx (f(g(x))) = f'(g(x)) * g'(x)
+
+In this case, f(u) = ln(u) and g(x) = x, so:
+
+f(u) = ln(u) => f'(u) = 1/u
+g(x) = x => g'(x) = 1
+
+Now, we can apply the chain rule:
+
+d/dx (ln(x)) = f'(u) * g'(x) = (1/u) * (1) = 1/x
+
+Therefore, the derivative of f(x) = ln(x) is:
+
+f'(x) = 1/x
+
+The short answer is: f'(x) = 1/x.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Integrate ?x^2 dx.,(1/3)x^3 + C,Definition: ?x^n dx = x^{n+1}/(n+1) + C. Plug n = 2.,Medium,Integration,(x^3)/3,"To integrate ?x^2 dx, we use the power rule of integration for polynomials which states that the integral of x^n is (x^(n+1))/(n+1), where n is any real number except for -1. Applying this rule to the integral of x^2 dx, we have (x^(2+1))/(2+1) = (x^3)/3. 
+
+So, the integral of x^2 dx is (x^3)/3.
+
+The short answer is: (x^3)/3.",(x^3)/3 + C,"To integrate ∫x^2 dx, we can start by using the power rule of integration, which states that if we have a function of the form f(x) = x^n, then the integral of f(x) is given by:
+
+∫x^n dx = (x^(n+1))/(n+1) + C
+
+In this case, we have f(x) = x^2, so we can apply the power rule with n = 2:
+
+∫x^2 dx = (x^(2+1))/(2+1) + C
+
+Simplifying, we get:
+
+∫x^2 dx = (x^3)/3 + C
+
+The short answer is: ∫x^2 dx = (x^3)/3 + C",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999
+"Find the area of a parallelogram base 10, height 3.",30,Area = base * height = 10*3 = 30.,Medium,Geometry,30 square units,"To find the area of a parallelogram, we use the formula A = base x height. Given that the base is 10 and the height is 3, we plug these values into the formula: A = 10 x 3 = 30. Therefore, the area of the parallelogram is 30 square units.
+
+The short answer is: 30 square units.",30,"To find the area of the parallelogram, we can use the formula:
+
+Area = base × height
+
+In this case, the base is 10 and the height is 3. So, we can plug these values into the formula:
+
+Area = 10 × 3
+
+To multiply, we need to multiply the numbers together:
+
+10 × 3 = 30
+
+Therefore, the area of the parallelogram is 30.
+
+The short answer is: 30.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Solve for y: y/3 + 5 = 9.,12,Subtract 5: y/3 = 4; Multiply both sides by 3: y = 12.,Medium,Algebra,12,"First, we need to isolate the variable y by getting rid of the constant term 5. To do this, we need to move it to the other side of the equation by subtracting 5 from both sides:
+
+y/3 + 5 - 5= 9 - 5
+y/3 = 4
+
+Next, we need to get rid of the coefficient 1/3 in front of the y by multiplying both sides of the equation by 3:
+
+3(y/3) = 3(4)
+y = 12
+
+Therefore, the solution for y is y = 12.
+
+The short answer is: y = 12.",12,"Let's solve for y step by step:
+
+First, we can subtract 5 from both sides of the equation to get:
+
+y/3 + 5 - 5 = 9 - 5
+
+This simplifies to:
+
+y/3 = 4
+
+Next, we can multiply both sides of the equation by 3 to get rid of the fraction:
+
+3(y/3) = 3(4)
+
+This simplifies to:
+
+y = 12
+
+Therefore, y is equal to 12.
+
+The short answer is: y = 12.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999
+Integrate ?1/x dx.,ln|x| + C,Integral of 1/x is natural log of |x| plus C.,Medium,Integration,ln |x| + C,"To integrate 1/x dx, we need to use the basic rule of integration which says that the integral of x^n dx is x^(n+1)/(n+1) + C, where n is any real number except -1, and C is the constant of integration.
+
+In this case, the integral of 1/x dx becomes ln |x| + C, where ln represents the natural logarithm.
+
+So the short answer is: ln |x| + C.",ln|x| + C,"Let's break down the integration step by step:
+
+Integrate 1/x dx
+
+Step 1: Recognize the integral as a basic logarithmic integral. We know that ∫(1/u) du = ln|u| + C, where C is the constant of integration.
+
+Step 2: Rewrite the given integral in the form of the basic logarithmic integral: ∫1/x dx = ∫(1/u) du, where u = x.
+
+Step 3: Evaluate the integral by substituting u = x and du = dx:
+
+∫(1/x) dx = ∫(1/u) du = ln|u| + C
+
+Step 4: Substitute back u = x to express the answer in terms of the original variable x:
+
+∫(1/x) dx = ln|x| + C
+
+Therefore, the final answer is:
+
+The short answer is: ∫(1/x) dx = ln|x| + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find the area of a trapezoid with bases 8;4; and height 6.,36,Area = 0.5*(b1 + b2)*h = 0.5*(8+4)*6 = 0.5*12*6 = 36.,Medium,Geometry,36,"To find the area of a trapezoid, we can use the formula: Area = 0.5 * (b1 + b2) * h, where b1 and b2 are the lengths of the two bases and h is the height.
+
+Given that the bases are 8 and 4, and the height is 6, we can plug these values into the formula: Area = 0.5 * (8 + 4) * 6 = 0.5 * 12 * 6 = 36.
+
+Therefore, the area of the trapezoid is 36 square units.
+
+The short answer is: 36.",36,"To find the area of a trapezoid, we need to use the formula:
+
+Area = (1/2) × (sum of bases) × height
+
+In this case, the bases are 8 and 4, and the height is 6. Let's plug in the values:
+
+Area = (1/2) × (8 + 4) × 6
+= (1/2) × 12 × 6
+= 6 × 6
+= 36
+
+So, the area of the trapezoid is 36 square units.
+
+The short answer is: 36.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Solve: 2(x-3) = 8.,7,Expand: 2x-6=8; Add 6: 2x=14; Divide: x=7.,Medium,Algebra,7,"To solve the equation 2(x-3) = 8, we must first distribute the 2 on the left side, which gives us 2x - 6 = 8. 
+Next, we add 6 to both sides to isolate the variable: 2x = 14. 
+Lastly, we divide both sides by 2 to solve for x: x = 7.
+
+The short answer is: x = 7.",7,"Let's break down the equation step by step:
+
+1. The equation is 2(x-3) = 8. We can start by following the order of operations (PEMDAS) and evaluating the expression inside the parentheses.
+
+2(x-3) = 2x - 6 (since we're multiplying 2 by the expression inside the parentheses, x-3)
+
+So the equation becomes: 2x - 6 = 8
+
+2. Now we want to get all the terms with the variable (x) on one side of the equation, so we can isolate x. To do this, we can add 6 to both sides of the equation.
+
+2x - 6 + 6 = 8 + 6
+
+This simplifies to: 2x = 14
+
+3. Finally, to isolate x, we can divide both sides of the equation by 2.
+
+(2x) / 2 = 14 / 2
+
+This simplifies to: x = 7
+
+The short answer is: x = 7.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Integrate ?e^x dx.,e^x + C,?e^x dx = e^x + C.,Medium,Integration,e^x + C,"To integrate ?e^x dx, we can use the formula for integrating exponential functions. The integral of e^x is simply e^x. Therefore, when we integrate ?e^x dx, we get e^x + C, where C is the constant of integration.
+
+The short answer is: e^x + C.",e^x + C,"To integrate e^x dx, we can use the fact that the derivative of e^x is also e^x, which is known as the power rule. Specifically, the power rule states that if f(x) = x^n, then the derivative of f(x) is f'(x) = nx^(n-1).
+
+Applying the power rule to e^x, we get:
+
+∫e^x dx = ?
+
+Since e^x is a special function where the power is 1, we can apply the power rule directly. This gives us:
+
+∫e^x dx = e^x + C
+
+where C is the constant of integration.
+
+The short answer is: ∫e^x dx = e^x + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+"Find the equation of a circle cent. (2,3) radius 5.",(x-2)^2 + (y-3)^2 = 25,"Equation: (x-h)^2 + (y-k)^2 = r^2. h=2, k=3, r=5.",Complex,Geometry,0,"To find the equation of a circle with center (2,3) and radius 5, we'll use the standard form of the equation of a circle: (x - h)^2 + (y - k)^2 = r^2, where (h,k) is the center of the circle and r is the radius.
+
+Given that the center is (2,3) and the radius is 5, we plug these values into the standard form equation:
+(x - 2)^2 + (y - 3)^2 = 5^2
+(x - 2)^2 + (y - 3)^2 = 25
+
+Expanding and simplifying:
+(x - 2)(x - 2) + (y - 3)(y - 3) = 25
+x^2 - 4x + 4 + y^2 - 6y + 9 = 25
+x^2 + y^2 - 4x - 6y + 13 = 25
+
+Bringing all terms to one side, we have the final equation of the circle:
+x^2 + y^2 - 4x - 6y - 12 = 0
+
+The short answer is: x^2 + y^2 - 4x - 6y - 12 = 0",25,"To find the equation of a circle, we need to use the standard form of the equation for a circle:
+
+(x - h)^2 + (y - k)^2 = r^2
+
+where (h, k) is the center of the circle and r is the radius.
+
+Given that the center of the circle is (2, 3) and the radius is 5, we can plug in these values into the equation:
+
+(x - 2)^2 + (y - 3)^2 = 5^2
+
+(x - 2)^2 + (y - 3)^2 = 25
+
+This is the final equation of the circle.
+
+The short answer is: (x - 2)^2 + (y - 3)^2 = 25.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Solve: x^2 + 2x - 8 = 0.,"2, -4","Quadratic formula: x = [-2±sqrt(4+32)]/2 = [-2±6]/2 = 2,-4.",Complex,Algebra,"2, -4","To solve the equation x^2 + 2x - 8 = 0, we first need to use the quadratic formula: x = (-b ± √(b^2 - 4ac))/2a, where a = 1, b = 2, and c = -8.
+
+Plugging in these values, we get x = (-2 ± √(2^2 - 4(1)(-8)))/(2*1) = (-2 ± √(4 + 32))/2 = (-2 ± √36)/2 = (-2 ± 6)/2.
+
+This gives us two possible solutions: x = (-2+6)/2 = 4/2 = 2 or x = (-2-6)/2 = -8/2 = -4.
+
+Therefore, the solutions to the equation x^2 + 2x - 8 = 0 are x = 2 and x = -4.
+
+The short answer is: x = 2, -4",2,"Let's solve the equation step by step:
+
+x^2 + 2x - 8 = 0
+
+Step 1: Try to factor the left-hand side of the equation:
+
+x^2 + 2x - 8 = (x + 4)(x - 2) = 0
+
+Step 2: Set each factor equal to 0 and solve for x:
+
+x + 4 = 0 => x = -4
+
+x - 2 = 0 => x = 2
+
+Step 3: Write the solutions to the equation:
+
+x = -4 or x = 2
+
+Therefore, the solutions to the equation are x = -4 and x = 2.
+
+The short answer is: x = -4 or x = 2.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999
+Evaluate ?(2x + 1) dx.,x^2 + x + C,Integrate term by term: ?2x dx = x^2;?1 dx = x.,Complex,Integration,x^2 + x + C,"To evaluate the integral ∫(2x + 1) dx, we need to find the antiderivative of the given function with respect to x.
+
+First, we integrate 2x with respect to x, which gives us x^2. Then, we integrate 1 with respect to x, which gives us x.
+
+Therefore, the antiderivative of 2x + 1 with respect to x is x^2 + x.
+
+So, the definite integral of (2x + 1) dx is x^2 + x + C, where C is the constant of integration.
+
+The short answer is: x^2 + x + C.",x^2 + x + C,"I'd be happy to help!
+
+The given integral is: ∫(2x + 1) dx
+
+Step 1: Recognize that the integrand (2x + 1) is a linear expression. In the context of calculus, the integral of a linear expression is equal to the antiderivative of the expression.
+
+Step 2: Let's find the antiderivative of 2x. We can do this by recalling that the antiderivative of x is (1/2)x^2 + C (where C is the constant of integration). To find the antiderivative of 2x, we can multiply the antiderivative of x by 2. This gives us:
+
+∫2x dx = 2(1/2)x^2 + C = x^2 + C
+
+Step 3: Now, let's find the antiderivative of 1. This is straightforward, as the antiderivative of 1 is simply x + C.
+
+Step 4: Combine the antiderivatives we found above to get the final antiderivative:
+
+∫(2x + 1) dx = x^2 + x + C
+
+The short answer is: ∫(2x + 1) dx = x^2 + x + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+Differentiate f(x) = x^2 sin(x).,2x sin(x) + x^2 cos(x),"Use product rule: (uv)' = u'v + uv'; x^2' = 2x, sin(x)' = cos(x).",Complex,Differentiation,2xsin(x) + x^2cos(x),"To differentiate f(x) = x^2 sin(x), we will use the product rule. 
+The product rule states that if we have two functions, u(x) and v(x), the derivative of their product, u(x)v(x), is given by u'(x)v(x) + u(x)v'(x).
+
+Let u(x) = x^2 and v(x) = sin(x). 
+Taking the derivative of u(x), we get u'(x) = 2x. 
+Taking the derivative of v(x), we get v'(x) = cos(x).
+
+Now, applying the product rule, we have:
+f'(x) = u'(x)v(x) + u(x)v'(x)
+f'(x) = (2x)(sin(x)) + (x^2)(cos(x))
+f'(x) = 2xsin(x) + x^2cos(x)
+
+Therefore, the derivative of f(x) = x^2 sin(x) is f'(x) = 2xsin(x) + x^2cos(x).
+
+The short answer is: f'(x) = 2xsin(x) + x^2cos(x)",2x sin(x) + x^2 cos(x),"To differentiate f(x) = x^2 sin(x), we'll follow the product rule and chain rule.
+
+1. Let's break down f(x) into its two parts: f(x) = u(x)v(x), where u(x) = x^2 and v(x) = sin(x).
+
+2. Using the product rule, the derivative of f(x) is the derivative of u(x)v(x). The product rule states that if we have a function f(x) = u(x)v(x), then its derivative is f'(x) = u'(x)v(x) + u(x)v'(x).
+
+3. Now, let's find the derivatives of u(x) and v(x). The derivative of a constant multiple of a function is the same constant multiple times the derivative of the function. So, for u(x) = x^2, we have u'(x) = d/dx(x^2) = 2x. For v(x) = sin(x), we have v'(x) = d/dx(sin(x)) = cos(x).
+
+4. Now, we can plug these back into the product rule formula:
+
+f'(x) = u'(x)v(x) + u(x)v'(x)
+= (2x)(sin(x)) + (x^2)(cos(x))
+
+5. Simplify the expression by combining like terms:
+
+f'(x) = 2x sin(x) + x^2 cos(x)
+
+The short answer is: f'(x) = 2x sin(x) + x^2 cos(x).",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Find the area of an equilateral triangle side 6.,15.59,Area = (sqrt(3)/4)*a^2; sqrt(3)/4*36 = 15.59.,Complex,Geometry,The area of an equilateral triangle with side length 6 is 9√3,"To find the area of an equilateral triangle with side length 6, we first need to calculate the height of the triangle. Since an equilateral triangle has all three sides equal, we can use the formula for the height of an equilateral triangle, which is $\sqrt{3}/2$ times the side length. 
+
+Thus, the height of our equilateral triangle is $\sqrt{3}/2 * 6 = 3\sqrt{3}$.
+
+Next, we can use the formula for finding the area of a triangle, which is $1/2 * base * height$. Since our equilateral triangle has all sides equal, the base is also 6. 
+
+Therefore, the area of the equilateral triangle = $1/2 * 6 * 3\sqrt{3} = 9\sqrt{3}$.
+
+The short answer is: The area of an equilateral triangle with side length 6 is 9√3.",9√3,"To find the area of an equilateral triangle with side length 6, we can use the formula for the area of an equilateral triangle:
+
+Area = (√3/4) × side^2
+
+Where side is the length of one side of the triangle. In this case, the side length is 6.
+
+First, we need to square the side length:
+
+side^2 = 6^2 = 36
+
+Then, we multiply the result by (√3/4):
+
+Area = (√3/4) × 36 = (√3/4) × 36
+
+To simplify this expression, we can multiply 4 on both the numerator and the denominator:
+
+Area = (√3/4) × 36 = (√3) × 9 = 9√3
+
+So, the area of the equilateral triangle is 9√3.
+
+The short answer is: 9√3.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find the intersection of y=2x+5 and y=-x+11.,"(2,9)","Set 2x+5 = -x+11; 3x=6, x=2; y=2*2+5=9.",Complex,Algebra,"the intersection point is (2, 9)","To find the intersection of the two equations y=2x+5 and y=-x+11, we set the two equations equal to each other: 2x+5=-x+11. 
+
+First, we add x to both sides: 2x+x+5=11. This becomes 3x+5=11. 
+
+Next, we subtract 5 from both sides: 3x=6. 
+
+Lastly, we divide by 3 to solve for x: x=2. 
+
+Now that we have our x-value, we can substitute it back into one of the original equations to find the y-value. Let's use y=2x+5. So, y=2(2)+5=4+5=9. 
+
+Therefore, the intersection point is (2, 9).
+
+The short answer is: the intersection point is (2, 9).","(6, 17)","To find the intersection of the two lines, we need to set the two equations equal to each other:
+
+y = 2x + 5
+y = -x + 11
+
+We can then solve for x by subtracting the two equations:
+
+2x - x = 11 - 5
+x = 6
+
+Now that we have the value of x, we can substitute it into one of the original equations to find the corresponding value of y. We'll use the first equation:
+
+y = 2x + 5
+y = 2(6) + 5
+y = 12 + 5
+y = 17
+
+So, the intersection of the two lines occurs at the point (6, 17).
+
+The short answer is: (6, 17).",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Differentiate f(x) = ln(x^2 + 1).,(2x)/(x^2+1),"Chain rule: Derivative of ln(u) is 1/u * du/dx; u=x^2+1, du/dx=2x.",Complex,Differentiation,2x / (x^2 + 1),"To differentiate the given function f(x) = ln(x^2 + 1), we can apply the chain rule for differentiation. 
+
+Let u = x^2 + 1. 
+Then f(x) = ln(u). 
+Now, applying the chain rule, we have:
+f'(x) = (1/u) * u' = (1/(x^2 + 1)) * (2x) = 2x / (x^2 + 1).
+
+Therefore, the derivative of f(x) = ln(x^2 + 1) is f'(x) = 2x / (x^2 + 1).
+
+The short answer is: f'(x) = 2x / (x^2 + 1).",(2x) / (x^2 + 1),"Let's differentiate f(x) = ln(x^2 + 1) step by step.
+
+1. Recall the chain rule of differentiation, which states that if y = g(h(x)), then y' = g'(h(x)) \* h'(x).
+2. In this case, y = ln(x^2 + 1), so we can write y as a function of g(u) = ln(u) and h(x) = x^2 + 1.
+3. Then, y = g(h(x)) = ln(x^2 + 1), so the chain rule gives us:
+
+y' = g'(h(x)) \* h'(x)
+
+4. We need to find the derivatives of g(u) = ln(u) and h(x) = x^2 + 1.
+
+For g(u), the derivative is simply g'(u) = 1/u.
+
+For h(x), the derivative is h'(x) = d/dx (x^2 + 1) = 2x.
+
+5. Now, substitute these derivatives back into the chain rule equation:
+
+y' = g'(h(x)) \* h'(x) = (1/(x^2 + 1)) \* 2x
+
+6. Simplify the expression:
+
+y' = (2x) / (x^2 + 1)
+
+The short answer is: (2x) / (x^2 + 1).",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Integrate ?x cos(x) dx.,cos(x) + x sin(x) + C,"Integration by parts: let u=x, dv=cos(x)dx.",Complex,Integration,x sin(x) + cos(x) + C,"To find the indefinite integral of ?x cos(x) dx, we can use integration by parts. Let u = x and dv = cos(x) dx. Then, du = dx and v = sin(x). 
+
+Using the integration by parts formula ?u dv = uv - ?v du, we have:
+
+x sin(x) - ? sin(x) dx
+
+Integrating sin(x) gives us -cos(x), so the final integral becomes:
+
+x sin(x) + cos(x) + C
+
+Therefore, the indefinite integral of ?x cos(x) dx is x sin(x) + cos(x) + C.
+
+The short answer is: x sin(x) + cos(x) + C",-x sin(x) + C,"To integrate ?x cos(x) dx, we can start by recognizing it as a product of two functions: ?x and cos(x). We can use the power rule of integration, which states that if we have a function of the form f(x) = x^n, then the integral of f(x) with respect to x is given by ∫x^n dx = (x^(n+1))/(n+1) + C.
+
+However, the function ?x cos(x) is not in the form f(x) = x^n, so we need to break it down further.
+
+We can use the following trigonometric identity:
+
+cos(x) = sin(x + π/2)
+
+to substitute sin(x + π/2) for cos(x). This will allow us to integrate the function ?x sin(x + π/2) dx.
+
+Next, we can use the chain rule of integration, which states that if we have a function of the form f(x) = g(h(x)), then the integral of f(x) with respect to x is given by ∫f(x) dx = ∫g(h(x)) * h'(x) dx.
+
+In this case, we can let g(u) = u sin(u) and h(x) = x + π/2, so that:
+
+?x sin(x + π/2) dx = ∫u sin(u) du
+
+We can now use the power rule of integration to integrate sin(u):
+
+∫u sin(u) du = (-u cos(u)) + C
+
+Now we can substitute x + π/2 for u to get:
+
+(-x cos(x)) + C
+
+Then, we can use the trigonometric identity cos(x + π/2) = sin(x) to substitute sin(x) for cos(x):
+
+(-x sin(x)) + C
+
+So the final answer is:
+
+The short answer is: -x sin(x) + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find the volume of a sphere with radius 3.,113.1,Volume = (4/3)?r^3 = (4/3)?*27 ? 113.10.,Complex,Geometry,36π,"To find the volume of a sphere, we can use the formula V = (4/3)πr^3, where r is the radius of the sphere. Given that the radius is 3, we plug this value into the formula:
+
+V = (4/3)π(3)^3
+V = (4/3)π(27)
+V = 36π
+
+Therefore, the volume of a sphere with radius 3 is 36π cubic units.
+
+The short answer is: 36π",339,"To find the volume of a sphere, we can use the formula:
+
+V = (4/3)πr^3
+
+Where V is the volume, π is a mathematical constant approximately equal to 3.14, and r is the radius of the sphere.
+
+Given that the radius of the sphere is 3, we can plug this value into the formula:
+
+V = (4/3)π(3)^3
+
+To evaluate this expression, we can follow the order of operations (PEMDAS):
+
+1. Raise 3 to the power of 3: 3^3 = 27
+2. Multiply 4 and π: 4 × 3.14 ≈ 12.56
+3. Multiply 12.56 by 27: 12.56 × 27 ≈ 339.12
+
+Therefore, the volume of the sphere is approximately:
+
+The short answer is: 339.12 cubic units.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999
+Solve: x^3 - 27 = 0.,3,x^3=27; cube root both sides: x=3.,Complex,Algebra,3,"To solve the equation x^3 - 27 = 0, we first need to add 27 to both sides of the equation to isolate the x^3 term. This gives us x^3 = 27.
+
+Next, we need to find the cube root of both sides to solve for x. The cube root of 27 is 3, so x = 3.
+
+Therefore, the solution to the equation x^3 - 27 = 0 is x = 3.
+
+The short answer is: x = 3.",3,"Let's break down the solution step by step.
+
+First, we recognize that the equation is a cubic equation, which can be factored as:
+
+x^3 - 27 = (x - 3)(x^2 + 3x + 9) = 0
+
+The product of two binomials is equal to zero when one of the binomials is zero. So, we can set each factor equal to zero and solve for x:
+
+x - 3 = 0 --> x = 3
+
+x^2 + 3x + 9 = 0
+
+This is a quadratic equation, which can be factored as:
+
+(x + 3)^2 = 0 --> x + 3 = 0 --> x = -3
+
+So, we have found two roots: x = 3 and x = -3.
+
+However, we can't stop here because we are dealing with a cubic equation. We need to find a third root, which is known as a ""non-real root"" because it doesn't correspond to a real number.
+
+To find this root, we can use the following method: substitute one of the known roots into the original equation and simplify. We'll use x = 3:
+
+(3)^3 - 27 = 27 - 27 = 0
+
+This simplifies to zero, so our original equation is indeed satisfied at x = 3.
+
+Now, we know that x = 3 is a root of the equation. We can also check that x = -3 is a root by substituting it into the original equation:
+
+(-3)^3 - 27 = -27 - 27 = -54 ≠ 0
+
+This shows that x = -3 is not a root of the equation.
+
+Finally, we can conclude that the only real root of the equation is x = 3.
+
+The short answer is: x = 3.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find max value f(x)= -x^2 + 6x - 5.,4,"Vertex of parabola: x=-b/2a, a=-1,b=6; x=-6/2*-1=3; f(3)=-(3^2)+6*3-5=9+18-5=4.",Top Complex,Algebra,The maximum value of f(x) is 4,"To find the maximum value of the function f(x) = -x^2 + 6x - 5, we need to determine the vertex of the parabola. The vertex of a parabola in the form y = ax^2 + bx + c is given by the formula x = -b/2a.
+
+In this case, a = -1 and b = 6. Plugging these values into the formula, we get x = -6 / (2*(-1)) = -6 / -2 = 3.
+
+Now, we can find the maximum value of the function by substituting x = 3 back into the original function: f(3) = -(3)^2 + 6(3) - 5 = -9 + 18 - 5 = 4.
+
+Therefore, the maximum value of f(x) is 4 when x = 3.
+
+The short answer is: The maximum value of f(x) is 4.",The maximum value of the function is 4,"To find the maximum value of the function f(x) = -x^2 + 6x - 5, we need to complete the square and find the vertex of the parabola.
+
+Step 1: Write the function in the form f(x) = ax^2 + bx + c.
+
+In this case, f(x) = -x^2 + 6x - 5.
+
+Step 2: Identify the coefficients a, b, and c.
+
+a = -1, b = 6, and c = -5.
+
+Step 3: Complete the square by adding (b/2a)^2 to both sides of the equation.
+
+f(x) = -x^2 + 6x - 5 = -x^2 + 6x - 5 + (3/1)^2
+
+Step 4: Simplify the equation by combining like terms.
+
+f(x) = -x^2 + 6x - 5 + 9
+
+Step 5: Write the equation in the form f(x) = a(x-h)^2 + k.
+
+f(x) = -1(x-3)^2 - 4
+
+Step 6: Identify the vertex of the parabola.
+
+The vertex is located at x = 3, since (h,k) = (3,-4).
+
+Step 7: Evaluate the function at the vertex to find the maximum value.
+
+Substitute x = 3 into the original function:
+
+f(3) = -3^2 + 6(3) - 5
+= -9 + 18 - 5
+= 4
+
+The short answer is: The maximum value of the function is 4.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Differentiate f(x)=x^2 e^x.,e^x(x^2 + 2x),"Product rule: (u v)'=u'v+uv'; u=x^2, u'=2x, v=e^x, v'=e^x.",Top Complex,Differentiation,2xe^x + x^2e^x,"To differentiate f(x)=x^2 e^x, we need to use the product rule. The product rule states that if we have two functions, u(x) and v(x), then the derivative of their product uv is given by u'v + uv', where u' and v' are the derivatives of u and v, respectively.
+
+In this case, let u(x) = x^2 and v(x) = e^x. Taking the derivatives of u and v, we have u'(x) = 2x and v'(x) = e^x.
+
+Now we can apply the product rule to find the derivative of f(x):
+f'(x) = u'v + uv'
+f'(x) = (2x)(e^x) + (x^2)(e^x)
+f'(x) = 2xe^x + x^2e^x
+
+Therefore, the derivative of f(x)=x^2 e^x is f'(x) = 2xe^x + x^2e^x.
+
+The short answer is: f'(x) = 2xe^x + x^2e^x.",x^2 e^x + 2xe^x,"Let's differentiate f(x) = x^2 e^x step by step:
+
+1. We can rewrite f(x) as f(x) = x^2 e^x = u e^x, where u = x^2.
+2. Now, we can apply the chain rule, which states that the derivative of a composite function is the derivative of the outer function evaluated at the inner function, times the derivative of the inner function.
+3. In this case, the outer function is e^x, and the inner function is u = x^2. The derivative of the outer function is e^x.
+4. The derivative of the inner function u = x^2 is du/dx = d(x^2)/dx = 2x.
+5. So, applying the chain rule, we get f'(x) = d(e^u)/dx e^u + e^u du/dx = e^x (u') + e^x (2x).
+6. Now, we need to substitute u = x^2 back into the expression. We get f'(x) = e^x (x^2) + 2xe^x = x^2 e^x + 2xe^x.
+
+The short answer is: f'(x) = x^2 e^x + 2xe^x.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999
+Evaluate ?x e^x dx.,e^x(x-1) + C,"Integration by parts: u=x, dv=e^x dx; du=dx, v=e^x.",Top Complex,Integration,,"To evaluate the integral ∫x e^x dx, we can use integration by parts.
+Let u = x and dv = e^x dx. Therefore, du = dx and v = e^x.
+The formula for integration by parts is given by ∫u dv = uv - ∫v du.
+Using this formula, we have:
+∫x e^x dx = x e^x - ∫e^x dx
+∫x e^x dx = x e^x - e^x + C
+So, the final answer is: x e^x - e^x + C.",,"To evaluate the integral ?, we need to apply the fundamental theorem of calculus, which states that the indefinite integral of a function f(x) with respect to x is equal to the antiderivative F(x) of f(x), which can be written as F(x) = ?f(x) dx.
+
+First, we need to find the antiderivative of e^x, which is easily found using the property of the exponential function that states that the derivative of e^x is e^x. Therefore, the antiderivative of e^x is ?
+
+??x e^x dx = ?x e^x + C
+
+Where C is the constant of integration.
+
+So, the short answer is: ?x e^x dx = ?x e^x + C.",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find the area under y=2x from x=1 to x=3.,8,Definite integral:?1^3 2x dx = [x^2]_1^3 = 9-1=8.,Top Complex,Integration,8,"To find the area under the curve y=2x from x=1 to x=3, we need to calculate the definite integral of 2x with respect to x from 1 to 3. 
+
+First, we find the antiderivative of 2x, which is x^2. 
+
+Next, we evaluate the antiderivative at the upper limit (3) and subtract the value at the lower limit (1). 
+
+So, the area under the curve y=2x from x=1 to x=3 is: (3^2) - (1^2) = 9 - 1 = 8.
+
+The short answer is: 8.",11/3,"To find the area under the curve y=2x from x=1 to x=3, we can use the formula for the area of a rectangle and integrate the function with respect to x.
+
+Step 1: Identify the area we need to find. Since the area is bounded by the curve y=2x and the x-axis, we can integrate the function 2x with respect to x.
+
+Step 2: Integrate the function 2x with respect to x. This can be done using the power rule of integration, which states that:
+
+∫x^n dx = (x^(n+1))/(n+1) + C
+
+where n is the power to which x is raised, and C is the constant of integration.
+
+In this case, we have:
+
+∫2x dx = 2∫x dx = 2[(x^2)/2] + C
+
+Simplifying the expression, we get:
+
+∫2x dx = x^2 + C
+
+Step 3: Use the limits of integration to evaluate the definite integral. We are looking for the area under the curve from x=1 to x=3, so we will evaluate the definite integral as follows:
+
+∫(3^2 - 1^2) 2x dx = ∫2x^2 dx from x=1 to x=3
+
+Evaluating the definite integral, we get:
+
+[2x^3/3] from 1 to 3
+
+= [(2(3)^3)/(3)] - [(2(1)^3)/(3)]
+
+= [18/3] - [2/3]
+
+= 6 - 2/3
+
+= 11/3
+
+The short answer is: 11/3",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999
+Find point of inflection of y=x^3 - 3x^2 +2.,1,Inflection where y''=0: y''=6x-6=0; x=1.,Top Complex,Differentiation,1,"To find the point of inflection of y=x^3 - 3x^2 + 2, we first need to find the second derivative of the function. The first derivative can be found by taking the derivative of y=x^3 - 3x^2 + 2, which is y'=3x^2 - 6x. Then, the second derivative is found by taking the derivative of the first derivative, which yields y''=6x - 6.
+
+Next, we need to find the x-values where the second derivative equals zero to determine potential points of inflection. Setting y''=0 gives us the equation 6x - 6 = 0, which can be simplified to x = 1.
+
+To confirm that this critical point is indeed a point of inflection, we must analyze the concavity of the function around x=1. We can do this by checking the sign of the second derivative for values of x less than and greater than 1. For x < 1: if we pick x=0, then y''(0) = 6(0) - 6 = -6 which is negative; for x > 1: if we pick x=2, then y''(2) = 6(2) - 6 = 6 which is positive.
+
+Since the sign changes from negative to positive at x=1, the point x=1 is a point of inflection.
+
+The short answer is: The point of inflection is at x=1.","The point of inflection is (0, 2)","Let's find the point of inflection of the function y = x^3 - 3x^2 + 2.
+
+Step 1: Find the first derivative of the function:
+
+y = x^3 - 3x^2 + 2
+y' = 3x^2 - 6x
+
+Step 2: Find the second derivative of the function:
+
+y' = 3x^2 - 6x
+y'' = 6x - 6
+
+Step 3: Find the critical points of the function by setting the first derivative equal to 0:
+
+3x^2 - 6x = 0
+x(3x - 6) = 0
+x = 0 or x = 2
+
+Step 4: Determine the nature of the critical points by examining the second derivative:
+
+At x = 0, y'' = 6(0) - 6 = -6 (negative), so x = 0 is a point of inflection.
+At x = 2, y'' = 6(2) - 6 = 6 (positive), so x = 2 is a local maximum.
+
+Step 5: Find the point of inflection by substituting x = 0 into the original function:
+
+y = (0)^3 - 3(0)^2 + 2 = 2
+
+The short answer is: The point of inflection is (0, 2).",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999
+Calculate the volume between x=0 and x=1 for y=x^2 revolved about x-axis.,0.098,"Inflection where y''=0: y''=6x-6=0; x=1.""
+Calculate the volume between x=0 and x=1 for y=x^2 revolved about x-axis.,Top Complex,Calculus,0.098,""Volume: V=??0^1 (x^2)^2 dx = ??0^1 x^4 dx = ?*[x^5/5]_0^1 = ?*1/5=0.2??0.628",Top Complex,Calculus,π/5,"To calculate the volume of the region between the curve y=x^2, the x-axis, and the vertical lines x=0 and x=1 when revolved around the x-axis, we can use the disk method formula. 
+
+First, we need to find the radius of each disk at a general x-coordinate. The radius of each disk is the y-value of the curve at that x-coordinate, so the radius is x^2.
+
+Next, we need to find the height of each disk which is the differential length dx.
+
+The formula for the volume of a solid of revolution using the disk method is: 
+V = π∫[0,1] (x^2)^2 dx
+
+V = π∫[0,1] x^4 dx
+
+V = π * (1/5)x^5 Evaluated from 0 to 1
+
+V = π * [(1/5)(1)^5 - (1/5)(0)^5]
+
+V = π * 1/5
+
+Therefore, the volume between x=0 and x=1 for y=x^2 revolved about the x-axis is π/5.
+
+The short answer is: π/5.",π/5,"Let's break down the problem step by step:
+
+1. The equation of the surface is y = x^2, and we want to find the volume between x = 0 and x = 1. This means we need to find the volume of the solid formed by revolving the curve y = x^2 between x = 0 and x = 1 around the x-axis.
+2. To do this, we can use the method of disks. The volume of the solid is equal to the sum of the volumes of the disks formed by revolving the curve around the x-axis between x = 0 and x = 1.
+3. The volume of a disk is given by the formula: 
+
+V = ∫[0,1] π(R^2)dx
+
+where R is the radius of the disk. In this case, the radius of the disk is equal to the value of y at a given x, which is x^2.
+
+4. So, we have:
+
+V = ∫[0,1] π(x^2)^2 dx
+
+5. Simplifying the integrand, we get:
+
+V = ∫[0,1] πx^4 dx
+
+6. Integrate the expression with respect to x, from x = 0 to x = 1:
+
+V = π((1/5)x^5) | [0,1]
+= π((1/5)(1)^5 - (1/5)(0)^5)
+= π(1/5)
+= π/5
+
+The short answer is: π/5",0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999

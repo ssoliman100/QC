@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Explanation Evaluator</title>
+</head>
+<body>
+    <h1>Explanation Evaluator</h1>
+    <form method="post" action="/evaluate">
+        <textarea name="explanation" rows="5" cols="60" placeholder="Paste your explanation here..."></textarea><br>
+        <button type="submit">Evaluate</button>
+    </form>
+    {% if score is not none %}
+        <h2>Score: {{ score }}</h2>
+        <p>Explanation: {{ explanation }}</p>
+    {% endif %}
+</body>
+</html>

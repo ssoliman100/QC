@@ -1,0 +1,4 @@
+question,robustness_openai_counterfactual_score,robustness_openai_paraphrase_consistency,robustness_openai_adversarial_robustness,robustness_openai_noise_sensitivity,robustness_openai_domain_transfer_robustness,robustness_groq_counterfactual_score,robustness_groq_paraphrase_consistency,robustness_groq_adversarial_robustness,robustness_groq_noise_sensitivity,robustness_groq_domain_transfer_robustness
+"Find the distance between points (1,2) and (4,6)?",0.42315904917824615,0.5749088278190033,0.6000000000000001,0.3,0.5,0.45361311875272065,0.6031026396598803,0.6000000000000001,0.3,0.5
+What is the derivative of x^2 + 3x + 1?,0.4743473985763582,0.6734582465252102,0.8,0.3,0.5,0.5690440802184258,0.6280020409588196,0.8,0.3,0.5
+Solve for x: 2x + 5 = 13,0.5798967886523978,0.5521359812657896,0.6000000000000001,0.3,0.5,0.5317582848575355,0.6745351067695686,0.6000000000000001,0.3,0.5

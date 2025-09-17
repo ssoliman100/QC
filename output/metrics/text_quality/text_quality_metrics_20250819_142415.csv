@@ -1,0 +1,4 @@
+question,text_quality_openai_rouge1,text_quality_openai_rouge2,text_quality_openai_rougeL,text_quality_openai_bleu,text_quality_openai_bertscore_precision,text_quality_openai_bertscore_recall,text_quality_openai_bertscore_f1,text_quality_openai_readability,text_quality_openai_fluency,text_quality_groq_rouge1,text_quality_groq_rouge2,text_quality_groq_rougeL,text_quality_groq_bleu,text_quality_groq_bertscore_precision,text_quality_groq_bertscore_recall,text_quality_groq_bertscore_f1,text_quality_groq_readability,text_quality_groq_fluency
+"Find the distance between points (1,2) and (4,6)?",0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999
+What is the derivative of x^2 + 3x + 1?,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999
+Solve for x: 2x + 5 = 13,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999

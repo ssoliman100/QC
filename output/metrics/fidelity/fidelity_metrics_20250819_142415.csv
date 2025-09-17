@@ -1,0 +1,4 @@
+question,jaccard_similarity_openai,jaccard_similarity_groq
+"Find the distance between points (1,2) and (4,6)?",0.23076923076923078,0.11702127659574468
+What is the derivative of x^2 + 3x + 1?,0.3783783783783784,0.27941176470588236
+Solve for x: 2x + 5 = 13,0.3888888888888889,0.21212121212121213

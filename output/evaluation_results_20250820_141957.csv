@@ -1,0 +1,258 @@
+question,ground_truth_answer,ground_truth_reasoning,complexity_level,math_type,predicted_answer_openai,predicted_explanation_openai,predicted_answer_groq,predicted_explanation_groq,jaccard_similarity_openai,simulatability_openai,prediction_drop_openai,sufficiency_score_openai,necessity_score_openai,explanation_similarity_openai,explanation_sensitivity_openai,text_quality_openai_rouge1,text_quality_openai_rouge2,text_quality_openai_rougeL,text_quality_openai_bleu,text_quality_openai_bertscore_precision,text_quality_openai_bertscore_recall,text_quality_openai_bertscore_f1,text_quality_openai_readability,text_quality_openai_fluency,robustness_openai_counterfactual_score,robustness_openai_paraphrase_consistency,robustness_openai_adversarial_robustness,robustness_openai_noise_sensitivity,robustness_openai_domain_transfer_robustness,jaccard_similarity_groq,simulatability_groq,prediction_drop_groq,sufficiency_score_groq,necessity_score_groq,explanation_similarity_groq,explanation_sensitivity_groq,text_quality_groq_rouge1,text_quality_groq_rouge2,text_quality_groq_rougeL,text_quality_groq_bleu,text_quality_groq_bertscore_precision,text_quality_groq_bertscore_recall,text_quality_groq_bertscore_f1,text_quality_groq_readability,text_quality_groq_fluency,robustness_groq_counterfactual_score,robustness_groq_paraphrase_consistency,robustness_groq_adversarial_robustness,robustness_groq_noise_sensitivity,robustness_groq_domain_transfer_robustness,overall_prediction_drop_openai,overall_prediction_drop_groq,overall_accuracy_openai,overall_accuracy_groq,overall_completeness_openai,overall_completeness_groq,overall_consistency_openai,overall_consistency_groq,overall_explanation_stability_openai,overall_explanation_stability_groq,overall_logical_consistency_openai,overall_logical_consistency_groq,overall_temporal_consistency_openai,overall_temporal_consistency_groq
+Integrate ?1/x dx.,ln|x| + C,Integral of 1/x is natural log of |x| plus C.,Medium,Integration,ln|x| + C,"To integrate 1/x dx, we can use the basic integral formula for ln|x|. So, the integral of 1/x can be represented as ln|x| + C, where C is the constant of integration.
+
+Therefore, the short answer is: ln|x| + C",ln|x| + C,"To integrate 1/x dx, we can use the power rule of integration, which states that if we have a function of the form f(x) = x^n, then the integral of f(x) with respect to x is given by:
+
+∫x^n dx = (x^(n+1))/(n+1) + C
+
+In our case, we have f(x) = 1/x, which is equivalent to x^(-1). Since the exponent is -1, we can substitute n = -1 into the power rule formula:
+
+∫1/x dx = ∫x^(-1) dx = (x^(-1+1))/(1-1) + C
+
+Evaluating the expression, we get:
+
+∫1/x dx = lim(x→∞) (x^0) / 0 + C
+
+Since the limit is undefined, we can ignore it and focus on the constant term C. This means that our final answer is:
+
+∫1/x dx = ln|x| + C
+
+The short answer is: ∫1/x dx = ln|x| + C.",0.17647058823529413,1.0,0.0,1.0,0.8423,1.0,0.19258337787867363,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.4715288330013029,0.7010573860388821,0.6000000000000001,0.3,0.5,0.07142857142857142,1.0,0.0,1.0,0.9522,1.0,0.3893505415513159,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999,0.5158760547644032,0.7154118515446509,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Find the volume of a sphere with radius 3.,113.1,Volume = (4/3)?r^3 = (4/3)?*27 ? 113.10.,Complex,Geometry,36π,"To find the volume of a sphere, we use the formula V = (4/3)πr^3, where r is the radius of the sphere. In this case, the radius is 3, so we substitute it into the formula:
+
+V = (4/3)π(3)^3
+V = (4/3)π(27)
+V = (4/3)(27π)
+V = 36π
+
+Therefore, the volume of a sphere with radius 3 is 36π.
+
+The short answer is: 36π",The volume of the sphere is approximately 113,"To find the volume of a sphere with radius 3, we can use the formula:
+
+V = (4/3)πr^3
+
+where V is the volume, π is a mathematical constant approximately equal to 3.14, and r is the radius of the sphere.
+
+First, we plug in the given value of the radius, r = 3:
+
+V = (4/3)π(3)^3
+
+Next, we simplify the expression:
+
+V = (4/3)π(27)
+
+= (4/3) × 3.14 × 27
+
+= 113.04
+
+The short answer is: The volume of the sphere is approximately 113.04 cubic units.",0.1590909090909091,0.0,0.0,0.0127,0.0,0.25,0.24731989829100334,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.4322976548938629,0.7464589882308434,0.8,0.3,0.5,0.1320754716981132,0.0,0.0,0.0224,0.0551,0.12,0.43529800627152604,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5999744496049868,0.718753539660772,0.8,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Solve for y: y/3 + 5 = 9.,12,Subtract 5: y/3 = 4; Multiply both sides by 3: y = 12.,Medium,Algebra,12,"To solve for y in the equation y/3 + 5 = 9, we first need to isolate y. 
+
+Subtract 5 from both sides: 
+y/3 = 4 
+
+Multiply both sides by 3 to eliminate the fraction: 
+y = 12 
+
+Therefore, the final answer is y = 12. 
+
+The short answer is: y = 12",12,"Let's solve for y step by step:
+
+Given equation: y/3 + 5 = 9
+
+Step 1: Subtract 5 from both sides of the equation to isolate the term with y:
+
+y/3 + 5 - 5 = 9 - 5
+
+This simplifies to:
+
+y/3 = 4
+
+Step 2: Multiply both sides of the equation by 3 to eliminate the fraction:
+
+(y/3) × 3 = 4 × 3
+
+This simplifies to:
+
+y = 12
+
+Therefore, the value of y is 12.
+
+The short answer is: y = 12.",0.34210526315789475,1.0,0.0,1.0,0.9655,1.0,0.22485338341747152,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.602317453030614,0.521644262908037,0.6000000000000001,0.3,0.5,0.2916666666666667,1.0,0.0,1.0,0.9067,1.0,0.44426788655824123,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999,0.6054939961418414,0.6145585424399681,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Evaluate ?x e^x dx.,e^x(x-1) + C,"Integration by parts: u=x, dv=e^x dx; du=dx, v=e^x.",Top Complex,Integration,x*e^x - e^x + C,"To evaluate the integral ?x e^x dx, we will integrate by parts. Let u = x and dv = e^x dx. 
+Then, du = dx and v = e^x. 
+Using the integration by parts formula: ∫u dv = uv - ∫v du, we have:
+
+∫x e^x dx = x*e^x - ∫e^x dx
+∫x e^x dx = x*e^x - e^x + C
+
+Therefore, the integral of ?x e^x dx is x*e^x - e^x + C.
+
+The short answer is: x*e^x - e^x + C.",xe^x - e^x + C,"To evaluate the integral ∫x e^x dx, we can use integration by parts. Here's the step-by-step solution:
+
+1. Let u = x and dv = e^x dx. Then, du = dx and v = ∫e^x dx = e^x.
+2. Apply the formula for integration by parts: ∫udv = uv - ∫vdu.
+3. Substitute the values: ∫x e^x dx = xe^x - ∫e^x dx.
+4. The integral inside the parentheses is already evaluated, so we can simplify: ∫x e^x dx = xe^x - e^x + C, where C is the constant of integration.
+
+The short answer is: ∫x e^x dx = xe^x - e^x + C.",0.14583333333333334,0.0,0.0,0.0508,0.0,0.5925925925925926,0.2611643913381476,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5607194324292899,0.47713277275962507,0.8,0.3,0.5,0.1111111111111111,0.0,0.0,0.04,0.0024,0.6153846153846154,0.30113043224144675,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5483906837450397,0.6881245493155108,0.8,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Integrate ?x^2 dx.,(1/3)x^3 + C,Definition: ?x^n dx = x^{n+1}/(n+1) + C. Plug n = 2.,Medium,Integration,x^3/3 + C,"To integrate ?x^2 dx, we will use the power rule of integration. This rule states that the integral of x^n dx is (1/(n+1)) * x^(n+1) + C, where C is the constant of integration. In this case, n=2, so we have x^(2+1)/(2+1) = x^3/3 + C. Therefore, the integral of x^2 dx is x^3/3 + C.
+
+The short answer is: x^3/3 + C.",(x^3) / 3 + C,"To integrate x^2 dx, we can use the power rule of integration, which states that:
+
+∫x^n dx = (x^(n+1)) / (n+1) + C
+
+where n is the power of x in the original function.
+
+In this case, n = 2, so we can plug that value in:
+
+∫x^2 dx = (x^(2+1)) / (2+1) + C
+
+Simplifying the expression, we get:
+
+∫x^2 dx = (x^3) / 3 + C
+
+The short answer is: ∫x^2 dx = (x^3) / 3 + C.",0.2549019607843137,0.0,0.0,0.0673,0.0045,0.6666666666666666,0.21414622140627892,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5607122078596227,0.7207503110556772,0.8,0.3,0.5,0.23636363636363636,0.0,0.0,0.0375,0.0,0.64,0.2902269436707201,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.8999999999999999,0.5769273701261459,0.6102612563033136,0.8,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Find the intersection of y=2x+5 and y=-x+11.,"(2,9)","Set 2x+5 = -x+11; 3x=6, x=2; y=2*2+5=9.",Complex,Algebra,"The intersection point is (2, 9)","To find the intersection of the two lines, we need to solve the system of equations by setting y equal to each other:
+
+2x + 5 = -x + 11
+Adding x to both sides:
+3x + 5 = 11
+Subtracting 5 from both sides:
+3x = 6
+Dividing by 3:
+x = 2
+
+Now, plug x = 2 back into one of the original equations to find the y-coordinate:
+
+y = 2(2) + 5
+y = 4 + 5
+y = 9
+
+Therefore, the intersection point of the two lines is (2, 9).
+
+The short answer is: The intersection point is (2, 9).","The point of intersection is (2, 9)","Let's find the intersection of the two lines y = 2x + 5 and y = -x + 11.
+
+We can start by writing the two equations together:
+
+2x + 5 = y
+-y = -x + 11
+
+Our goal is to find the value of x that makes both equations true. To do this, we can set the two equations equal to each other:
+
+2x + 5 = -x + 11
+
+Now, let's solve for x. We can start by combining like terms:
+
+2x + x = 11 - 5
+3x = 6
+
+Next, we can divide both sides by 3:
+
+x = 6/3
+x = 2
+
+Now that we have found the value of x, we can plug it back into either of the original equations to find the corresponding value of y. Let's use the first equation:
+
+2x + 5 = 2(2) + 5
+= 4 + 5
+= 9
+
+So, the point of intersection is (2, 9).
+
+The short answer is: The point of intersection is (2, 9).",0.047619047619047616,0.0,0.0,0.0214,0.0,0.2702702702702703,0.4441226849808466,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.8999999999999999,0.46954370895214087,0.6016892241427396,0.6000000000000001,0.3,0.5,0.0449438202247191,0.0,0.0,0.0135,0.0,0.25,0.48749477694918864,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.46595902107742043,0.4684351848751829,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Integrate?2dx.,2x + C,Definition: ?a dx = a*x + C.,Simple,Integration,2x + C,"To integrate 2dx, we are essentially finding the antiderivative of the function 2 with respect to x. Since the antiderivative of any constant is that constant times x, the antiderivative of 2 is simply 2x. Therefore, ∫2dx = 2x + C, where C is the constant of integration.
+
+The short answer is: 2x + C.",x^2 + C,"Let's break down the integration step by step:
+
+The given integral is: ∫2x dx
+
+First, we recognize that the integral is of the form ∫f(x) dx, where f(x) = 2x. In this case, we can integrate 2x directly by applying the power rule of integration, which states that:
+
+∫x^n dx = (x^(n+1))/(n+1) + C
+
+Here, n = 1, so we substitute n = 1 into the formula:
+
+∫x dx = (x^(1+1))/(1+1) + C
+= (x^2)/2 + C
+
+Now, we need to integrate 2x, which is equivalent to multiplying the expression inside the integral by 2:
+
+∫2x dx = 2∫x dx
+= 2((x^2)/2 + C)
+= x^2 + C
+
+So, the final answer is:
+
+The short answer is: x^2 + C",0.14634146341463414,1.0,0.0,1.0,0.933,1.0,0.1921870417180886,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5241927535983073,0.5396665603091817,0.8,0.3,0.5,0.0945945945945946,0.0,0.0,0.0198,0.0,0.7692307692307693,0.479766811715731,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.7,0.9999999999999999,0.5985742463791919,0.7473005238281623,0.8,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Find the derivative of f(x) = e^x.,e^x,Definition: Derivative of exponential: d/dx [e^x] = e^x.,Medium,Differentiation,e^x,"To find the derivative of f(x) = e^x, we'll use the chain rule. 
+
+Step 1: Let y = e^x 
+Step 2: Take the derivative of y with respect to x 
+       dy/dx = d/dx (e^x)
+Step 3: Apply the chain rule, which states that the derivative of e^u with respect to x is e^u times the derivative of u with respect to x. In this case, u = x.
+       dy/dx = e^x * d/dx(x) 
+       dy/dx = e^x * 1
+       dy/dx = e^x
+
+Therefore, the derivative of f(x) = e^x is f'(x) = e^x.
+
+The short answer is: f'(x) = e^x.",1,"To find the derivative of f(x) = e^x, we can use the power rule of differentiation, which states that if f(x) = x^n, then f'(x) = nx^(n-1).
+
+In this case, f(x) = e^x, so we can set n = 1 (since the exponent on the base-e is 1). Applying the power rule, we get:
+
+f'(x) = 1*(e^x)^(1-1) = 1*e^0 = e^0
+
+Since e^0 = 1, the derivative of f(x) = e^x is simply:
+
+f'(x) = 1
+
+The short answer is: f'(x) = 1.",0.13725490196078433,1.0,0.0,1.0,0.9792,1.0,0.45327526445028055,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.8999999999999999,0.5564531373826722,0.457481013959009,0.4,0.3,0.5,0.10909090909090909,0.0,0.0,1.0,0.0,0.0,0.3859396899014382,0.5,0.3,0.4,0.4,0.7,0.6,0.65,0.85,0.9999999999999999,0.5954087146286489,0.6220991579354014,0.4,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+Solve for y: 2y - 8 = 0.,4,Definition: Linear equation. Step 1: 2y - 8 = 0; Step 2: Add 8 to both sides: 2y = 8; Step 3: Divide by 2: y = 4.,Simple,Algebra,4,"To solve for y in the equation 2y - 8 = 0, we first need to isolate y. 
+
+1. Add 8 to both sides of the equation:
+2y - 8 + 8 = 0 + 8
+2y = 8
+
+2. Divide both sides by 2 to solve for y:
+2y/2 = 8/2
+y = 4
+
+Therefore, the solution to the equation 2y - 8 = 0 is y = 4.
+
+The short answer is: y = 4",4,"Let's break down the problem step by step:
+
+1. We are given the equation: 2y - 8 = 0
+2. Our goal is to solve for y, which means we need to isolate y on one side of the equation.
+3. To do this, we can start by adding 8 to both sides of the equation. This will eliminate the -8 and give us:
+
+2y - 8 + 8 = 0 + 8
+2y = 8
+
+Notice that the +8 on the left-hand side cancels out the -8, leaving us with just 2y.
+4. Now, we need to isolate y further. To do this, we can divide both sides of the equation by 2. This will give us:
+
+(2y) / 2 = 8 / 2
+y = 4
+
+So, the value of y is 4.
+
+The short answer is: y = 4.",0.38636363636363635,1.0,0.0,1.0,0.9885,1.0,0.3048344340807286,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.5384487205736995,0.5478277560804761,0.6000000000000001,0.3,0.5,0.2125,1.0,0.0,1.0,0.9953,1.0,0.34759709832226415,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.46949648688312645,0.5249588897317954,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666
+"Find the area of a parallelogram base 10, height 3.",30,Area = base * height = 10*3 = 30.,Medium,Geometry,30 square units,"To find the area of a parallelogram, we use the formula Area = base x height. 
+Given the base is 10 and the height is 3, we plug these values into the formula: Area = 10 x 3 = 30. 
+Therefore, the area of the parallelogram is 30 square units.
+
+The short answer is: 30 square units.",30,"Let's break it down step by step!
+
+To find the area of a parallelogram, we use the formula:
+
+Area = base × height
+
+In this case, the base is 10 and the height is 3. We simply multiply these two values together:
+
+Area = 10 × 3
+= 30
+
+So, the area of the parallelogram is 30 square units.
+
+The short answer is: 30.",0.23529411764705882,0.0,0.0,1.0,0.0,0.23529411764705882,0.21693334446404572,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.47559897902270004,0.45427127271510126,0.6000000000000001,0.3,0.5,0.17391304347826086,1.0,0.0,1.0,0.9738,1.0,0.2754739684110498,0.5,0.3,0.4,0.4,0.7,0.6,0.65,1.0,0.9999999999999999,0.4715990610513643,0.5340847977231009,0.6000000000000001,0.3,0.5,0.0,0.0,0.0,0.0,0.0344,0.0226,0.7014823647176589,0.6394615384615385,0.09409714924305683,0.06130509058208666,0.9999999999999999,0.9999999999999999,0.09409714924305683,0.06130509058208666

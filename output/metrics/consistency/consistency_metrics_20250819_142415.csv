@@ -1,0 +1,4 @@
+question,explanation_similarity_openai,explanation_similarity_groq,explanation_sensitivity_openai,explanation_sensitivity_groq
+"Find the distance between points (1,2) and (4,6)?",1.0,1.0,0.3300250008100648,0.4477404318383921
+What is the derivative of x^2 + 3x + 1?,1.0,1.0,0.23025283566561353,0.3818385366262722
+Solve for x: 2x + 5 = 13,1.0,1.0,0.30604749823535926,0.3859599324347871
